@@ -1,0 +1,21 @@
+{
+ "status": "SUCCESS",
+ "total_s": 25.8,
+ "stages": [
+  {
+   "stage": "design basis + asset model (design_basis.json)",
+   "seconds": 0.15,
+   "status": "ok"
+  },
+  {
+   "stage": "economics: cost estimate, lifecycle, feasibility, decision, workbooks",
+   "seconds": 24.18,
+   "status": "ok"
+  },
+  {
+   "stage": "manifest",
+   "seconds": 1.43,
+   "status": "ok"
+  }
+ ]
+}

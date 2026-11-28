@@ -1,0 +1,27 @@
+id,wbs,name,discipline,duration_wk,preds,deliverable,kind,ES,EF,LS,LF,float,critical
+A100,1.1,"Project initiation, charter and scope confirmation",PM,2,[],Project charter,task,0,2,0,2,0,True
+A110,1.2,Kick-off with host utility and developer (meeting),PM,1,['A100'],Kick-off minutes,task,2,3,2,3,0,True
+A200,2.1,"Data request: F-12 model, protection, TS data; model validation",PLN,6,['A110'],Validated feeder model,task,3,9,3,9,0,True
+A210,2.2,Development load and phasing confirmation,PLN,4,['A110'],Load forecast memo,task,3,7,5,9,2,False
+A300,2.3,"Planning study: power flow, short circuit, BESS, alternatives, economics",PLN,6,"['A200', 'A210']",Planning report + workbooks,task,9,15,9,15,0,True
+M1,2.4,DECISION GATE: preferred alternative approved,PM,0,['A300'],Decision memo,milestone,15,15,15,15,0,True
+A400,3.1,"F-14 route selection, topographic and utility-locate survey",DES,8,['M1'],Survey base plan,task,15,23,15,23,0,True
+A410,3.2,"Geotechnical investigation (anchors, pole setting)",DES,6,['A400'],Geotechnical report,task,23,29,23,29,0,True
+A420,3.3,"Municipal consent, road-occupancy and easements",MUN,26,['A400'],Consents / easements,task,23,49,63,89,40,False
+A430,3.4,TS feeder-position and capacity confirmation (host utility),LDC,12,['M1'],TS position confirmation,task,15,27,33,45,18,False
+A500,4.1,Detailed design - development OH/UG (phase 1),DES,12,['M1'],IFC drawings (development),task,15,27,37,49,22,False
+A510,4.2,Detailed design - F-14 overhead line,DES,16,"['A400', 'A410']",IFC drawings (F-14),task,29,45,29,45,0,True
+A520,4.3,Protection & control design and settings,PC,10,"['A430', 'A510']",P&C package + settings,task,45,55,45,55,0,True
+A530,4.4,Design reviews (60 / 90 / IFC) and issue for construction,DES,6,"['A510', 'A520']",IFC package,task,55,61,63,69,8,False
+M2,4.5,MILESTONE: IFC issued (F-14),PM,0,['A530'],,milestone,61,61,69,69,8,False
+A600,5.1,Procure 3-ph / 1-ph padmount transformers (long lead),PRO,60,['A500'],PO + delivery,task,27,87,49,109,22,False
+A610,5.2,Procure 28 kV padmounted switchgear,PRO,44,['A500'],PO + delivery,task,27,71,65,109,38,False
+A620,5.3,"Procure poles, conductor, hardware (F-14)",PRO,20,['M2'],PO + delivery,task,61,81,69,89,8,False
+A630,5.4,"Procure TS breaker, relays (F-14 position)",PRO,52,['A520'],PO + delivery,task,55,107,55,107,0,True
+A700,6.1,Construct development OH/UG phase 1,CM,26,"['A600', 'A610']",Energized phase 1,task,87,113,109,135,22,False
+A710,6.2,Construct F-14 overhead line,CM,30,"['A620', 'A420']",Line complete,task,81,111,89,119,8,False
+A720,6.3,Install TS feeder position,CM,12,"['A630', 'M2']",Position installed,task,107,119,107,119,0,True
+A800,7.1,"Testing and commissioning (F-14, P&C, SW-SP tie)",PC,6,"['A710', 'A720']",Commissioning records,task,119,125,119,125,0,True
+A810,7.2,Energization and load transfer of Cedar Ridge to F-14,CM,2,['A800'],Switching order,task,125,127,125,127,0,True
+M3,7.3,MILESTONE: F-14 in service,PM,0,['A810'],,milestone,127,127,127,127,0,True
+A900,8.1,"As-built drawings, GIS update, closeout and lessons learned",GIS,8,['M3'],Closeout report,task,127,135,127,135,0,True

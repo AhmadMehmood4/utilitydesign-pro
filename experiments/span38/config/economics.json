@@ -1,0 +1,215 @@
+{
+ "meta": {
+  "schema": "UDP-ECON-1.0",
+  "revision": "C",
+  "date": "2026-11-26",
+  "base_date": "2026-Q4",
+  "currency": "CAD",
+  "location": "Southern Ontario (GTA / York Region), Canada - hypothetical site",
+  "status": "PRELIMINARY CONCEPTUAL ESTIMATE - EDUCATIONAL, NOT A QUOTATION, NOT FOR FUNDING DECISIONS"
+ },
+ "forecast": {
+  "years": 30,
+  "buildout_year": 10,
+  "existing_growth_after_horizon": 0.015,
+  "development_growth_after_buildout": 0.0,
+  "note": "Existing-load growth after the design-basis horizon (year 10) is an ASSUMPTION continued at the basis rate; development load held at build-out."
+ },
+ "financial": {
+  "study_period_years": 30,
+  "analysis_start_year": 2027,
+  "price_base_year": 2026,
+  "real_discount_rate": 0.043,
+  "discount_rate_sensitivity": [
+   0.03,
+   0.043,
+   0.07
+  ],
+  "inflation": 0.02,
+  "escalation_real_construction": 0.0,
+  "escalation_nominal": 0.03,
+  "cash_flow_convention": "costs in year t discounted by 1/(1+r)^t; year 0 = analysis start (undiscounted)",
+  "hst_treatment": "Excluded. Ontario HST (13%) assumed recoverable through input tax credits by a registered utility - assumption, not tax advice.",
+  "residual_value_method": "straight-line remaining service life at end of study period, real terms",
+  "fx_usd_cad": 1.3973,
+  "fx_low": 1.35,
+  "fx_high": 1.45
+ },
+ "losses": {
+  "energy_price_CAD_per_MWh": 127.91,
+  "energy_price_low": 57.51,
+  "energy_price_high": 160.0,
+  "load_factor": 0.55,
+  "loss_load_factor_formula": "LLF = 0.3 LF + 0.7 LF^2 (Buller-Woodrow type empirical relation)"
+ },
+ "estimate": {
+  "indirect_engineering_pct": 0.08,
+  "indirect_pm_cm_pct": 0.05,
+  "indirect_owner_pct": 0.03,
+  "indirect_basis": "applied ONLY to the direct-cost subtotal of library items whose source rate does NOT already include utility overheads/EPC (column includes_overheads = N)",
+  "contingency_pct": {
+   "low": 0.15,
+   "base": 0.25,
+   "high": 0.4
+  },
+  "contingency_basis": "applied to (direct + indirect); allowance for undeveloped design at a conceptual stage - illustrative, not a statistically derived value",
+  "labour_loaded_multiplier": 2.2,
+  "labour_multiplier_note": "Illustrative: converts a Job Bank median wage to a loaded crew-hour rate (benefits, supervision, small tools; heavy equipment priced separately)."
+ },
+ "bess": {
+  "pcs_block_MW": 0.5,
+  "calendar_life_years": 15,
+  "fom_pct_of_power_capex": 0.04,
+  "fom_includes_augmentation": true,
+  "replacement_real_cost_change_per_year": -0.02,
+  "decommissioning_pct": 0.05,
+  "residual_redeploy_factor": 0.5,
+  "aux_load_kW_per_MWh": 1.5,
+  "peak_days_per_year": 60,
+  "small_system_scale_factor": {
+   "low": 1.2,
+   "base": 1.35,
+   "high": 1.6
+  },
+  "degradation_no_augmentation_pct_per_year": 2.0,
+  "dispatch_margin_A": 0.0,
+  "candidates": [
+   [
+    1.0,
+    4.0
+   ],
+   [
+    1.5,
+    4.0
+   ],
+   [
+    1.5,
+    6.0
+   ],
+   [
+    2.0,
+    4.0
+   ],
+   [
+    2.0,
+    8.0
+   ]
+  ]
+ },
+ "feeder": {
+  "route_length_km": {
+   "low": 6.0,
+   "base": 8.0,
+   "high": 12.0
+  },
+  "route_basis": "design_basis feeders.F-14.length_km (ASSUMED; schematic in GIS, route not surveyed)",
+  "service_life_years": 50,
+  "om_pct_of_capex": 0.01,
+  "in_service": "need_year"
+ },
+ "common": {
+  "om_pct_of_capex": 0.01,
+  "service_life_years": 45
+ },
+ "staged": {
+  "bess_then_feeder": true
+ },
+ "mcda": {
+  "profiles": {
+   "Balanced": {
+    "lifecycle_cost": 0.3,
+    "initial_capex": 0.15,
+    "capacity_expansion": 0.2,
+    "reliability": 0.2,
+    "construction_disruption": 0.05,
+    "delivery_risk": 0.1
+   },
+   "Lowest initial cost": {
+    "lifecycle_cost": 0.15,
+    "initial_capex": 0.45,
+    "capacity_expansion": 0.1,
+    "reliability": 0.15,
+    "construction_disruption": 0.05,
+    "delivery_risk": 0.1
+   },
+   "Lowest lifecycle cost": {
+    "lifecycle_cost": 0.55,
+    "initial_capex": 0.1,
+    "capacity_expansion": 0.1,
+    "reliability": 0.15,
+    "construction_disruption": 0.05,
+    "delivery_risk": 0.05
+   },
+   "Expansion capability": {
+    "lifecycle_cost": 0.2,
+    "initial_capex": 0.1,
+    "capacity_expansion": 0.45,
+    "reliability": 0.15,
+    "construction_disruption": 0.05,
+    "delivery_risk": 0.05
+   },
+   "Minimal disruption": {
+    "lifecycle_cost": 0.2,
+    "initial_capex": 0.1,
+    "capacity_expansion": 0.1,
+    "reliability": 0.15,
+    "construction_disruption": 0.35,
+    "delivery_risk": 0.1
+   },
+   "Reliability": {
+    "lifecycle_cost": 0.2,
+    "initial_capex": 0.1,
+    "capacity_expansion": 0.1,
+    "reliability": 0.45,
+    "construction_disruption": 0.05,
+    "delivery_risk": 0.1
+   }
+  },
+  "note": "Weights are user-configurable and fixed BEFORE scoring; mandatory gates are applied first and are never traded off against weights."
+ },
+ "monte_carlo": {
+  "enabled": true,
+  "n": 5000,
+  "seed": 20261126,
+  "distribution": "triangular(low, base, high) per cost-library item group",
+  "correlation": "items within the same group fully correlated (same random draw); groups independent - documented simplification"
+ },
+ "oh": {
+  "reference_span_m": 45.0,
+  "reference_poles_per_km": 22.2,
+  "decomposition_note": "OH line = installed structures (poles x POLE-HONI) + per-km remainder (OH-LINE-NEW minus reference pole density x POLE-HONI). Lets pole-count changes (e.g. max span 45 -> 38 m) propagate to cost. Decomposition is an ASSUMPTION.",
+  "f14_poles_per_km": 22.2
+ },
+ "labour_hours": {
+  "common_commissioning": [
+   320,
+   480,
+   800
+  ],
+  "altc_tie_in_and_commissioning": [
+   400,
+   640,
+   1000
+  ],
+  "altc_temporary_switching": [
+   64,
+   96,
+   160
+  ],
+  "altb_commissioning": [
+   160,
+   240,
+   400
+  ],
+  "note": "Crew-hours (low/base/high) - ILLUSTRATIVE ALLOWANCES for work NOT included in installed unit rates."
+ },
+ "timing": {
+  "common_capex_year": 0,
+  "future_phase2_year": 5,
+  "capex_lead_years_before_need": 1
+ },
+ "decision": {
+  "tie_band": 0.05,
+  "note": "Decision rule step 3: if the cheapest gate-passing strategy is only conditionally feasible and an unconditionally feasible strategy is within this fraction of its PV, prefer the unconditionally feasible one. Fixed before results were inspected (Phase 3)."
+ }
+}

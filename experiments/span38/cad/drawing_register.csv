@@ -1,0 +1,17 @@
+drawing_no,title,sheet,scale,units,dxf,pdf,composition_check,revision,status
+UDP-E-001,"Overall electrical distribution single-line diagram (existing, proposed and ALT-C)",A1,NTS,mm,UDP-E-001.dxf,UDP-E-001.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-002,Existing feeder F-12 model equivalent and Cedar Ridge interconnection (scenario S2),A3,NTS,mm,UDP-E-002.dxf,UDP-E-002.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-003,Overall utility infrastructure routing plan,A1,1:4000,m,UDP-E-003.dxf,UDP-E-003.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-004,Overhead utility pole and span layout (OH-T1 and OH-B1),A1,1:2500,m,UDP-E-004.dxf,UDP-E-004.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-005,"Typical tangent pole arrangement (27.6 kV, crossarm construction)",A3,1:75,mm,UDP-E-005.dxf,UDP-E-005.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-006,Typical small-angle pole and guying arrangement,A3,1:100,mm,UDP-E-006.dxf,UDP-E-006.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-007,Typical dead-end pole arrangement with down guys,A3,1:100,mm,UDP-E-007.dxf,UDP-E-007.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-008-S1,Overhead line plan and profile - OH-T1 Concession Rd,A0,H 1:2000 / V 1:100,m,UDP-E-008-S1.dxf,UDP-E-008-S1.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-008-S2,Overhead line plan and profile - OH-B1 Ridge Ave,A1,H 1:2000 / V 1:100,m,UDP-E-008-S2.dxf,UDP-E-008-S2.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-008-S3,Overhead line plan and profile - OH-T1 Concession Rd - SYNTHETIC TERRAIN SENSITIVITY (illustrative),A0,H 1:2000 / V 1:100,m,UDP-E-008-S3.dxf,UDP-E-008-S3.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-009,Typical underground distribution loop and padmount transformer arrangement,A3,NTS,mm,UDP-E-009.dxf,UDP-E-009.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-010,Solar PV and BESS electrical interconnection single-line diagram,A3,NTS,mm,UDP-E-010.dxf,UDP-E-010.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-011,EV charging station electrical single-line diagram (EV-HUB-1),A3,NTS,mm,UDP-E-011.dxf,UDP-E-011.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-012,Proposed dedicated feeder F-14 alternative (ALT-C) - schematic and results,A3,NTS,mm,UDP-E-012.dxf,UDP-E-012.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-013,Typical road corridor and utility infrastructure cross-section (Concession Rd),A3,1:150,mm,UDP-E-013.dxf,UDP-E-013.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-014,Distribution equipment and utility pole schedule,A1,NTS,mm,UDP-E-014.dxf,UDP-E-014.pdf,PASS,B,PRELIMINARY - NOT FOR CONSTRUCTION

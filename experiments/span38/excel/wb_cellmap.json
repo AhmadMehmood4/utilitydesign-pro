@@ -1,0 +1,256 @@
+{
+ "note": "WB1 -> WB2 value map used by scripts/sync_workbooks.py",
+ "map": [
+  {
+   "label": "Common capital year 0 (common + allowance)",
+   "wb1": [
+    [
+     "07 Common CAPEX",
+     "C11"
+    ],
+    [
+     "07 Common CAPEX",
+     "C27"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "B6"
+   ]
+  },
+  {
+   "label": "Common capital phase 2",
+   "wb1": [
+    [
+     "07 Common CAPEX",
+     "C19"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "B7"
+   ]
+  },
+  {
+   "label": "ALT-A2 increment",
+   "wb1": [
+    [
+     "08 ALT-A CAPEX",
+     "C13"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "B8"
+   ]
+  },
+  {
+   "label": "ALT-C incremental",
+   "wb1": [
+    [
+     "10 ALT-C CAPEX",
+     "C21"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "B9"
+   ]
+  },
+  {
+   "label": "BESS 1/4 total",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "N16"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "D13"
+   ]
+  },
+  {
+   "label": "BESS 1/4 equipment",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "O16"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "E13"
+   ]
+  },
+  {
+   "label": "BESS 1/4 power capital",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "D16"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "F13"
+   ]
+  },
+  {
+   "label": "BESS 1.5/4 total",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "N17"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "D14"
+   ]
+  },
+  {
+   "label": "BESS 1.5/4 equipment",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "O17"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "E14"
+   ]
+  },
+  {
+   "label": "BESS 1.5/4 power capital",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "D17"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "F14"
+   ]
+  },
+  {
+   "label": "BESS 1.5/6 total",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "N18"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "D15"
+   ]
+  },
+  {
+   "label": "BESS 1.5/6 equipment",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "O18"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "E15"
+   ]
+  },
+  {
+   "label": "BESS 1.5/6 power capital",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "D18"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "F15"
+   ]
+  },
+  {
+   "label": "BESS 2/4 total",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "N19"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "D16"
+   ]
+  },
+  {
+   "label": "BESS 2/4 equipment",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "O19"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "E16"
+   ]
+  },
+  {
+   "label": "BESS 2/4 power capital",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "D19"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "F16"
+   ]
+  },
+  {
+   "label": "BESS 2/8 total",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "N20"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "D17"
+   ]
+  },
+  {
+   "label": "BESS 2/8 equipment",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "O20"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "E17"
+   ]
+  },
+  {
+   "label": "BESS 2/8 power capital",
+   "wb1": [
+    [
+     "09 ALT-B CAPEX",
+     "D20"
+    ]
+   ],
+   "wb2": [
+    "02 CAPEX Inputs",
+    "F17"
+   ]
+  }
+ ]
+}

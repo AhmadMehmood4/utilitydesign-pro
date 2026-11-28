@@ -1,0 +1,5 @@
+subdivision,homes,homes_per_tx,n_padmounts,tx_kVA,phase,riser_at
+N1,80,6,14,50,1,J1
+N2,120,6,20,50,1,J5
+N3,80,6,14,50,1,J3
+N4,150,6,25,50,2,J4

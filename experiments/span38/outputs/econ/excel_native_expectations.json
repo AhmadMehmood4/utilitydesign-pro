@@ -1,0 +1,371 @@
+{
+  "note": "Expected values for scripts/validate_excel_native.ps1 (desktop Excel via COM).",
+  "workbooks": {
+    "UDP_Engineering_Cost_Estimate.xlsx": {
+      "defined_names": [
+        "BASEYR",
+        "CONT_BASE",
+        "CONT_HIGH",
+        "CONT_LOW",
+        "DENS",
+        "DEV_MW",
+        "ESC",
+        "FX",
+        "HOMES",
+        "IND_ENG",
+        "IND_OWN",
+        "IND_PM",
+        "LABMULT",
+        "LIB_BASE",
+        "LIB_GROUP",
+        "LIB_HIGH",
+        "LIB_ID",
+        "LIB_LOW",
+        "LIB_OVH",
+        "SF_BASE",
+        "SF_HIGH",
+        "SF_LOW",
+        "TRUNK_SHARE"
+      ],
+      "required_formula_cells": [
+        [
+          "12 Summary",
+          "I6"
+        ],
+        [
+          "12 Summary",
+          "I7"
+        ],
+        [
+          "12 Summary",
+          "I8"
+        ],
+        [
+          "12 Summary",
+          "I9"
+        ],
+        [
+          "12 Summary",
+          "B11"
+        ]
+      ],
+      "checks": [
+        {
+          "sheet": "12 Summary",
+          "cell": "I6",
+          "expected": 16022329.106375469,
+          "label": "WB1 total base ALT-A"
+        },
+        {
+          "sheet": "12 Summary",
+          "cell": "I7",
+          "expected": 16341745.640451802,
+          "label": "WB1 total base ALT-A2"
+        },
+        {
+          "sheet": "12 Summary",
+          "cell": "I8",
+          "expected": 20462989.130957145,
+          "label": "WB1 total base ALT-B"
+        },
+        {
+          "sheet": "12 Summary",
+          "cell": "I9",
+          "expected": 33662838.56885405,
+          "label": "WB1 total base ALT-C"
+        },
+        {
+          "sheet": "12 Summary",
+          "cell": "B11",
+          "expected": "RECONCILED",
+          "label": "WB1 reconciliation flag"
+        }
+      ]
+    },
+    "UDP_Lifecycle_Economic_Analysis.xlsx": {
+      "defined_names": [
+        "AUX",
+        "BLK",
+        "CAP_A2",
+        "CAP_C0",
+        "CAP_CF",
+        "CAP_FDR",
+        "CEILPCT",
+        "DECOM",
+        "DISC_RATE",
+        "ETA",
+        "FOM",
+        "FUTYR",
+        "INFL",
+        "KAMW",
+        "LEAD",
+        "LF",
+        "LIFE_B",
+        "LIFE_C",
+        "LIFE_F",
+        "LIM",
+        "LLF",
+        "NEED",
+        "OM_C",
+        "OM_F",
+        "PKDAYS",
+        "PREFERRED",
+        "PRICE",
+        "REDEPLOY",
+        "REPCHG",
+        "SHAPE",
+        "SOCMAX",
+        "SOCMIN",
+        "START_YEAR",
+        "STUDY_YRS",
+        "TIE"
+      ],
+      "required_formula_cells": [
+        [
+          "CF REF-ALT-A",
+          "B17"
+        ],
+        [
+          "CF ALT-A2",
+          "B17"
+        ],
+        [
+          "CF ALT-C",
+          "B17"
+        ],
+        [
+          "CF Staged 1-4",
+          "B17"
+        ],
+        [
+          "CF Staged 1.5-4",
+          "B17"
+        ],
+        [
+          "CF Staged 1.5-6",
+          "B17"
+        ],
+        [
+          "CF Staged 2-4",
+          "B17"
+        ],
+        [
+          "CF Staged 2-8",
+          "B17"
+        ],
+        [
+          "09 LCC Comparison",
+          "D17"
+        ],
+        [
+          "09 LCC Comparison",
+          "D18"
+        ],
+        [
+          "04 Load Forecast",
+          "E38"
+        ],
+        [
+          "06 BESS Design Space",
+          "D44"
+        ],
+        [
+          "06 BESS Design Space",
+          "D45"
+        ],
+        [
+          "06 BESS Design Space",
+          "D46"
+        ],
+        [
+          "06 BESS Design Space",
+          "D47"
+        ],
+        [
+          "06 BESS Design Space",
+          "D48"
+        ]
+      ],
+      "checks": [
+        {
+          "sheet": "CF REF-ALT-A",
+          "cell": "B17",
+          "expected": 18402304.990624417,
+          "label": "PV REF"
+        },
+        {
+          "sheet": "CF ALT-A2",
+          "cell": "B17",
+          "expected": 18774997.650055196,
+          "label": "PV ALT-A2"
+        },
+        {
+          "sheet": "CF ALT-C",
+          "cell": "B17",
+          "expected": 30265647.60663454,
+          "label": "PV ALT-C"
+        },
+        {
+          "sheet": "CF Staged 1-4",
+          "cell": "B17",
+          "expected": 31903697.21309439,
+          "label": "PV STAGED BESS 1/4"
+        },
+        {
+          "sheet": "CF Staged 1.5-4",
+          "cell": "B17",
+          "expected": 31140418.521990992,
+          "label": "PV STAGED BESS 1.5/4"
+        },
+        {
+          "sheet": "CF Staged 1.5-6",
+          "cell": "B17",
+          "expected": 31883887.644559406,
+          "label": "PV STAGED BESS 1.5/6"
+        },
+        {
+          "sheet": "CF Staged 2-4",
+          "cell": "B17",
+          "expected": 30028702.896780282,
+          "label": "PV STAGED BESS 2/4"
+        },
+        {
+          "sheet": "CF Staged 2-8",
+          "cell": "B17",
+          "expected": 31724594.67376086,
+          "label": "PV STAGED BESS 2/8"
+        },
+        {
+          "sheet": "09 LCC Comparison",
+          "cell": "D17",
+          "expected": "ALT-C",
+          "label": "preferred strategy"
+        },
+        {
+          "sheet": "09 LCC Comparison",
+          "cell": "D18",
+          "expected": "RECONCILED",
+          "label": "WB2 reconciliation flag"
+        },
+        {
+          "sheet": "04 Load Forecast",
+          "cell": "E38",
+          "expected": 8.0,
+          "label": "need year"
+        },
+        {
+          "sheet": "06 BESS Design Space",
+          "cell": "D44",
+          "expected": 8.0,
+          "label": "last BESS year 1/4"
+        },
+        {
+          "sheet": "06 BESS Design Space",
+          "cell": "D45",
+          "expected": 10.0,
+          "label": "last BESS year 1.5/4"
+        },
+        {
+          "sheet": "06 BESS Design Space",
+          "cell": "D46",
+          "expected": 10.0,
+          "label": "last BESS year 1.5/6"
+        },
+        {
+          "sheet": "06 BESS Design Space",
+          "cell": "D47",
+          "expected": 13.0,
+          "label": "last BESS year 2/4"
+        },
+        {
+          "sheet": "06 BESS Design Space",
+          "cell": "D48",
+          "expected": 13.0,
+          "label": "last BESS year 2/8"
+        }
+      ]
+    },
+    "UDP_Project_Planning.xlsx": {
+      "defined_names": [
+        "BAC",
+        "PROJ_WEEKS",
+        "START"
+      ],
+      "required_formula_cells": [
+        [
+          "02 Schedule",
+          "C34"
+        ],
+        [
+          "02 Schedule",
+          "C36"
+        ],
+        [
+          "06 RACI",
+          "C34"
+        ],
+        [
+          "14 Cost-Schedule Control",
+          "B7"
+        ],
+        [
+          "14 Cost-Schedule Control",
+          "B9"
+        ],
+        [
+          "03 Gantt",
+          "B3"
+        ]
+      ],
+      "checks": [
+        {
+          "sheet": "02 Schedule",
+          "cell": "C34",
+          "expected": 135.0,
+          "label": "project duration (weeks)"
+        },
+        {
+          "sheet": "02 Schedule",
+          "cell": "C36",
+          "expected": "RECONCILED",
+          "label": "CPM reconciliation flag"
+        },
+        {
+          "sheet": "06 RACI",
+          "cell": "C34",
+          "expected": "OK",
+          "label": "exactly one Accountable per activity"
+        },
+        {
+          "sheet": "14 Cost-Schedule Control",
+          "cell": "B7",
+          "expected": 31809320.39906636,
+          "label": "project control budget (BAC)"
+        },
+        {
+          "sheet": "14 Cost-Schedule Control",
+          "cell": "B9",
+          "expected": "BRIDGE OK",
+          "label": "WB1 -> BAC cost bridge"
+        },
+        {
+          "sheet": "03 Gantt",
+          "cell": "B3",
+          "expected": "Timeline OK: 135 of 208 weeks shown",
+          "label": "Gantt horizon / overflow flag"
+        }
+      ],
+      "gantt": {
+        "sheet": "03 Gantt",
+        "horizon_weeks": 208,
+        "rows": [
+          6,
+          31
+        ],
+        "first_col": 7,
+        "ncol": 104,
+        "step": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+id,type,title,sheet,scale,native_file,pdf,revision,status
+UDP-E-001,CAD (DXF + PDF),"Overall electrical distribution single-line diagram (existing, proposed and ALT-C)",A1,NTS,cad/dxf/UDP-E-001.dxf,cad/pdf/UDP-E-001.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-002,CAD (DXF + PDF),Existing feeder F-12 model equivalent and Cedar Ridge interconnection (scenario S2),A3,NTS,cad/dxf/UDP-E-002.dxf,cad/pdf/UDP-E-002.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-003,CAD (DXF + PDF),Overall utility infrastructure routing plan,A1,1:4000,cad/dxf/UDP-E-003.dxf,cad/pdf/UDP-E-003.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-004,CAD (DXF + PDF),Overhead utility pole and span layout (OH-T1 and OH-B1),A1,1:2500,cad/dxf/UDP-E-004.dxf,cad/pdf/UDP-E-004.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-005,CAD (DXF + PDF),"Typical tangent pole arrangement (27.6 kV, crossarm construction)",A3,1:75,cad/dxf/UDP-E-005.dxf,cad/pdf/UDP-E-005.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-006,CAD (DXF + PDF),Typical small-angle pole and guying arrangement,A3,1:100,cad/dxf/UDP-E-006.dxf,cad/pdf/UDP-E-006.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-007,CAD (DXF + PDF),Typical dead-end pole arrangement with down guys,A3,1:100,cad/dxf/UDP-E-007.dxf,cad/pdf/UDP-E-007.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-008-S1,CAD (DXF + PDF),Overhead line plan and profile - OH-T1 Concession Rd,A0,H 1:2000 / V 1:100,cad/dxf/UDP-E-008-S1.dxf,cad/pdf/UDP-E-008-S1.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-008-S2,CAD (DXF + PDF),Overhead line plan and profile - OH-B1 Ridge Ave,A1,H 1:2000 / V 1:100,cad/dxf/UDP-E-008-S2.dxf,cad/pdf/UDP-E-008-S2.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-008-S3,CAD (DXF + PDF),Overhead line plan and profile - OH-T1 Concession Rd - SYNTHETIC TERRAIN SENSITIVITY (illustrative),A0,H 1:2000 / V 1:100,cad/dxf/UDP-E-008-S3.dxf,cad/pdf/UDP-E-008-S3.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-009,CAD (DXF + PDF),Typical underground distribution loop and padmount transformer arrangement,A3,NTS,cad/dxf/UDP-E-009.dxf,cad/pdf/UDP-E-009.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-010,CAD (DXF + PDF),Solar PV and BESS electrical interconnection single-line diagram,A3,NTS,cad/dxf/UDP-E-010.dxf,cad/pdf/UDP-E-010.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-011,CAD (DXF + PDF),EV charging station electrical single-line diagram (EV-HUB-1),A3,NTS,cad/dxf/UDP-E-011.dxf,cad/pdf/UDP-E-011.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-012,CAD (DXF + PDF),Proposed dedicated feeder F-14 alternative (ALT-C) - schematic and results,A3,NTS,cad/dxf/UDP-E-012.dxf,cad/pdf/UDP-E-012.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-013,CAD (DXF + PDF),Typical road corridor and utility infrastructure cross-section (Concession Rd),A3,1:150,cad/dxf/UDP-E-013.dxf,cad/pdf/UDP-E-013.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-E-014,CAD (DXF + PDF),Distribution equipment and utility pole schedule,A1,NTS,cad/dxf/UDP-E-014.dxf,cad/pdf/UDP-E-014.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L01,QGIS layout,Overall utility infrastructure site plan,A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L01.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L02,QGIS layout,Overhead 27.6 kV distribution network plan,A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L02.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L03,QGIS layout,"Utility pole and span arrangement (trunk OH-T1, T001-T016)",A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L03.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L04,QGIS layout,Underground 27.6 kV distribution infrastructure plan,A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L04.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L05,QGIS layout,"Solar PV, BESS and EV charging infrastructure plan",A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L05.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L06,QGIS layout,Pole mechanical loading and guying screening,A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L06.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L07,QGIS layout,Electrical voltage and equipment loading map - scenario S2,A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L07.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION
+UDP-GIS-L08,QGIS layout,Dedicated feeder F-14 alternative (ALT-C),A3,see layout,gis/cedar_ridge_phase2.qgz,gis/layouts_pdf/UDP-GIS-L08.pdf,B,PRELIMINARY - NOT FOR CONSTRUCTION

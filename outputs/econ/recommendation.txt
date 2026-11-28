@@ -1,0 +1,13 @@
+1. F-12 cannot accommodate Cedar Ridge to build-out: with the development on F-12 the head current exceeds the assumed planning limit (329.5 A) from analysis year 8 (2035); ALT-A and ALT-A2 FAIL mandatory gate G1 (the constraint is the F-12 head section, so a larger trunk conductor does not help). They are the cheapest options but are not eligible.
+
+2. Feasible strategies: ALT-C (new F-14) passes every mandatory gate with dependencies to confirm (TS feeder position, route/consents). BESS-based strategies only DEFER the feeder: with one 0.5 MW PCS block out, 1 MW / 4 MWh covers 1 year(s); the largest deferral in the candidate set is 6 years. All BESS strategies are CONDITIONALLY feasible (a complete BESS outage on a peak day leaves F-12 above the planning limit).
+
+3. Lifecycle cost (PV, real 2026 CAD, 4.3%, 30 yr): ALT-C $30.04M; best staged option STAGED BESS 2/4 $29.81M (difference -0.8%). Monte Carlo on cost uncertainty: P(ALT-C cheaper) = 52%. The two are economically indistinguishable at this estimate maturity.
+
+4. PREFERRED: ALT-C. Reason: STAGED BESS 2/4 has the lowest PV but is only conditionally feasible; ALT-C is within 0.8% (< 5% tie band, inside estimate uncertainty) and unconditionally feasible.
+
+5. Break-even: the staged option stays cheaper only while BESS capital is below ~1.07 x the base estimate or the F-14 cost exceeds ~0.94 x its base (see 11 Break-even). The decision is therefore sensitive to the F-14 route length, the TS feeder-position cost and BESS prices - these are the first items to firm up.
+
+6. Next steps: confirm TS feeder-position availability and cost with the host utility (gate condition D1); survey the F-14 route (D2); replace US-derived unit costs with host-utility unit costs; keep a staged BESS option as a fallback if the F-14 in-service date cannot meet the need year.
+
+All values are preliminary and educational for a hypothetical project; they are not a quotation, a funding recommendation or an engineering approval.

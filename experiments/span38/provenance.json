@@ -1,0 +1,28 @@
+{
+ "name": "span38",
+ "description": "Example: maximum pole span 45 -> 38 m (Phase 3 acceptance experiment, rebuilt through the Phase 4 experiment manager)",
+ "created": "2026-11-26T17:03:15",
+ "mode": "full",
+ "git_commit": "1e90e38",
+ "changes": [
+  {
+   "pid": "max_span",
+   "group": "Mechanical",
+   "label": "Maximum pole span",
+   "unit": "m",
+   "baseline": 45.0,
+   "new": 38.0,
+   "scale": 1.0,
+   "target": "basis"
+  }
+ ],
+ "basis_sha256": "f045027c2d79f010a8992996b4d89663150b1d46349afa5b7d896e3cee3d4cf7",
+ "econ_sha256": "2ab5a551ad9da51056edf818bfbf667880718fcb5dd1b40e24d266bb1f95b3ac",
+ "baseline_basis_sha256": "76da1c1b28d7fa21619f6868ae791c8d66ceba573d3d5853a8a0b2f2c1ede9c4",
+ "isolation_check": {
+  "status": "PASS",
+  "files_checked": 146,
+  "changed": [],
+  "checked": "2026-11-26T17:05:04"
+ }
+}

@@ -1,0 +1,264 @@
+{
+  "need_year": 8,
+  "need_calendar_year": 2035,
+  "planning_limit_A": 329.5,
+  "k_A_per_MW": 20.027280623625188,
+  "decision": {
+    "preferred": "ALT-C",
+    "PV": 30265647.60663454,
+    "reason": "STAGED BESS 2/4 has the lowest PV but is only conditionally feasible; ALT-C is within 0.8% (< 5% tie band, inside estimate uncertainty) and unconditionally feasible"
+  },
+  "ranking": [
+    {
+      "strategy": "STAGED BESS 2/4",
+      "PV": 30028702.896780282
+    },
+    {
+      "strategy": "ALT-C",
+      "PV": 30265647.60663454
+    },
+    {
+      "strategy": "STAGED BESS 1.5/4",
+      "PV": 31140418.521990992
+    },
+    {
+      "strategy": "STAGED BESS 2/8",
+      "PV": 31724594.67376086
+    },
+    {
+      "strategy": "STAGED BESS 1.5/6",
+      "PV": 31883887.644559406
+    },
+    {
+      "strategy": "STAGED BESS 1/4",
+      "PV": 31903697.21309439
+    }
+  ],
+  "capex": {
+    "low": {
+      "common_initial": 8184781.7764748335,
+      "common_future": 970284.9835958987,
+      "ALT-A2": 89524.90953761687,
+      "ALT-B": 2968372.6963752015,
+      "ALT-C": 9669531.998906212
+    },
+    "base": {
+      "common_initial": 14168810.93658778,
+      "common_future": 1853518.1697876886,
+      "ALT-A2": 319416.53407633357,
+      "ALT-B": 4440660.024581676,
+      "ALT-C": 17640509.462478578
+    },
+    "high": {
+      "common_initial": 21355229.949505385,
+      "common_future": 3120731.708398927,
+      "ALT-A2": 664288.0091918565,
+      "ALT-B": 7316309.836895875,
+      "ALT-C": 25384883.784391686
+    }
+  },
+  "lcc": {
+    "REF": {
+      "PV": 18402304.990624417,
+      "EAC": 1103308.5533180258,
+      "status": "INFEASIBLE"
+    },
+    "ALT-A": {
+      "PV": 18402304.990624417,
+      "EAC": 1103308.5533180258,
+      "status": "INFEASIBLE"
+    },
+    "ALT-A2": {
+      "PV": 18774997.650055196,
+      "EAC": 1125653.3084515983,
+      "status": "INFEASIBLE"
+    },
+    "ALT-C": {
+      "PV": 30265647.60663454,
+      "EAC": 1814574.2010645848,
+      "status": "FEASIBLE (dependencies to confirm)"
+    },
+    "STAGED BESS 1/4": {
+      "PV": 31903697.21309439,
+      "EAC": 1912783.3190249244,
+      "status": "CONDITIONALLY FEASIBLE"
+    },
+    "STAGED BESS 1.5/4": {
+      "PV": 31140418.521990992,
+      "EAC": 1867021.0132219929,
+      "status": "CONDITIONALLY FEASIBLE"
+    },
+    "STAGED BESS 1.5/6": {
+      "PV": 31883887.644559406,
+      "EAC": 1911595.6381114018,
+      "status": "CONDITIONALLY FEASIBLE"
+    },
+    "STAGED BESS 2/4": {
+      "PV": 30028702.896780282,
+      "EAC": 1800368.2021324483,
+      "status": "CONDITIONALLY FEASIBLE"
+    },
+    "STAGED BESS 2/8": {
+      "PV": 31724594.67376086,
+      "EAC": 1902045.2422639786,
+      "status": "CONDITIONALLY FEASIBLE"
+    }
+  },
+  "best_staged": "STAGED BESS 2/4",
+  "delta_pv_best_staged_minus_altc": -236944.70985425636,
+  "monte_carlo": {
+    "n": 5000,
+    "seed": 20261126,
+    "triangular_by_group": {
+      "OH": [
+        0.744891730745493,
+        1.0,
+        1.0221830916150345
+      ],
+      "EQ": [
+        0.7209667495685164,
+        1.0,
+        1.2790332504314836
+      ],
+      "UG": [
+        0.7347826360466974,
+        1.0,
+        1.3652173639533025
+      ],
+      "SUB": [
+        0.6433333333333333,
+        1.0,
+        1.8833333333333335
+      ],
+      "BESS": [
+        0.736,
+        1.0,
+        1.408
+      ],
+      "LAB": [
+        0.6599999999999999,
+        1.0,
+        1.3777777777777778
+      ]
+    },
+    "contingency_triangular": [
+      0.6,
+      1.0,
+      1.6
+    ],
+    "method": "triangular group multipliers on the base estimate; PV response linear in each group multiplier (first-order: costs enter PV linearly; the contingency x group cross-term is neglected); groups independent, items within a group fully correlated",
+    "percentiles": {
+      "ALT-C": {
+        "10": 27839128.30322683,
+        "50": 30067272.066299215,
+        "90": 32418726.501647417
+      },
+      "STAGED BESS 1/4": {
+        "10": 29545051.878407806,
+        "50": 31868042.71091678,
+        "90": 34314012.1129174
+      },
+      "STAGED BESS 1.5/4": {
+        "10": 28889659.86045126,
+        "50": 31160563.416190907,
+        "90": 33528645.12481694
+      },
+      "STAGED BESS 1.5/6": {
+        "10": 29623207.428396937,
+        "50": 31964712.56330079,
+        "90": 34387491.558983654
+      },
+      "STAGED BESS 2/4": {
+        "10": 27945228.627335653,
+        "50": 30126590.06903836,
+        "90": 32391543.651326463
+      },
+      "STAGED BESS 2/8": {
+        "10": 29533186.42042758,
+        "50": 31927734.75182401,
+        "90": 34381951.76005696
+      }
+    },
+    "P_ALTC_lower_than_best_staged": 0.5156
+  },
+  "breakevens": [
+    {
+      "question": "BESS capital-cost factor at which the best staged BESS strategy equals ALT-C (PV)",
+      "value": 1.0661193847656252,
+      "note": "Below this factor the staged option has the lower PV; above it ALT-C is cheaper. Feasibility gates unchanged."
+    },
+    {
+      "question": "F-14 capital factor at which ALT-C equals the best staged BESS strategy (PV)",
+      "value": 0.9437774658203124,
+      "note": "Above this factor the staged option is cheaper (it defers the feeder)."
+    },
+    {
+      "question": "Real discount rate at which ALT-C equals the best staged BESS strategy",
+      "value": 0.03720458984375,
+      "note": "Higher discount rates favour deferral (staged BESS)."
+    },
+    {
+      "question": "BESS residual / redeploy factor at break-even",
+      "value": 0.333343505859375,
+      "note": "Value recovered when the BESS is retired early."
+    }
+  ],
+  "bess_method_validation": {
+    "agree": 16,
+    "of": 16,
+    "P_req_MW": 0.6512991109027136,
+    "E_dis_MWh": 0.8178081053883364,
+    "E_nameplate_req_MWh": 1.0256310230012815,
+    "charge_needed_MWh": 0.9293273924867459,
+    "charge_headroom_MWh": 52.36239597899839,
+    "hours_over": 2.0,
+    "k_A_per_MW": 20.027280623625188
+  },
+  "capacity": {
+    "F14_remaining_A_yr10": 239.73442749609012,
+    "F14_remaining_MW_yr10_pf0.95": 10.887388513337566,
+    "F14_planning_capacity_MW_pf0.95": 14.96403563148324,
+    "ALT-C_capex_per_MW_planning_capacity": 1178860.4288915372,
+    "ALT-C_PV_incremental_per_MW_capacity": 792790.3212854235,
+    "F12_freed_A_yr10": 93.36018699479081,
+    "route_length_basis": "design_basis feeders.F-14.length_km (ASSUMED; schematic in GIS, route not surveyed)"
+  },
+  "nominal_pv_equals_real_pv": {
+    "REF": true,
+    "ALT-A": true,
+    "ALT-A2": true,
+    "ALT-C": true,
+    "STAGED BESS 1/4": true,
+    "STAGED BESS 1.5/4": true,
+    "STAGED BESS 1.5/6": true,
+    "STAGED BESS 2/4": true,
+    "STAGED BESS 2/8": true
+  },
+  "background_F12_limit_year_under_ALTC": 28,
+  "mcda_top_by_profile": {
+    "Balanced": "ALT-C",
+    "Lowest initial cost": "STAGED BESS 2/4",
+    "Lowest lifecycle cost": "ALT-C",
+    "Expansion capability": "ALT-C",
+    "Minimal disruption": "ALT-C",
+    "Reliability": "ALT-C"
+  },
+  "schedule_weeks": 135,
+  "critical_path": [
+    "A100",
+    "A110",
+    "A200",
+    "A300",
+    "M1",
+    "A400",
+    "A410",
+    "A510",
+    "A520",
+    "A630",
+    "A720",
+    "A800",
+    "A810",
+    "M3",
+    "A900"
+  ]
+}

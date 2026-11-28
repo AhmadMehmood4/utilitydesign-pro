@@ -1,0 +1,550 @@
+{
+  "powerflow": [
+    {
+      "scenario": "S0 Existing F-12 only",
+      "P_head_MW": 10.0662,
+      "Q_head_Mvar": 3.4189,
+      "I_head_A": 218.0475,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 66.1753,
+      "V_min_pu": 1.0046,
+      "V_min_bus": "F12-8",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 33.0876,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 0.0,
+      "losses_kW": 66.2066,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": null,
+      "V_SP_pu": null
+    },
+    {
+      "scenario": "S1 Phase 1 winter peak",
+      "P_head_MW": 12.7727,
+      "Q_head_Mvar": 4.356,
+      "I_head_A": 276.785,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 84.0015,
+      "V_min_pu": 0.9956,
+      "V_min_bus": "N2 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 42.0008,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 71.0005,
+      "losses_kW": 144.402,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": 2.6444,
+      "V_SP_pu": 0.9974
+    },
+    {
+      "scenario": "S2 Build-out winter peak (yr 10)",
+      "P_head_MW": 15.9468,
+      "Q_head_Mvar": 5.4731,
+      "I_head_A": 345.7928,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 104.9447,
+      "V_min_pu": 0.9879,
+      "V_min_bus": "N4 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 52.4724,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 71.4591,
+      "losses_kW": 234.9496,
+      "mv_v_violation": false,
+      "head_limit_violation": true,
+      "P_into_development_MW": 4.1309,
+      "V_SP_pu": 0.9909
+    },
+    {
+      "scenario": "S3 Build-out + BESS 1 MW peak-shave",
+      "P_head_MW": 14.9123,
+      "Q_head_Mvar": 5.3894,
+      "I_head_A": 325.2119,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 98.6986,
+      "V_min_pu": 0.99,
+      "V_min_bus": "N4 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 49.3493,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 71.3002,
+      "losses_kW": 200.4117,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": 3.1284,
+      "V_SP_pu": 0.9926
+    },
+    {
+      "scenario": "S4 Light load (30%) + PV 2 MW",
+      "P_head_MW": 1.7965,
+      "Q_head_Mvar": 1.0714,
+      "I_head_A": 42.9364,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 13.0308,
+      "V_min_pu": 1.0169,
+      "V_min_bus": "F12-7",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 7.1732,
+      "max_line": "OH trunk J3-J4",
+      "max_trafo_loading_pct": 20.7866,
+      "losses_kW": 7.9781,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": -1.2057,
+      "V_SP_pu": 1.0169
+    },
+    {
+      "scenario": "S5 Light load (30%) + PV 2 MW + BESS charging 1 MW",
+      "P_head_MW": 2.7985,
+      "Q_head_Mvar": 1.0777,
+      "I_head_A": 61.5292,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 18.6735,
+      "V_min_pu": 1.0152,
+      "V_min_bus": "N2 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 9.3368,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 20.8256,
+      "losses_kW": 10.0622,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": -0.2065,
+      "V_SP_pu": 1.0154
+    },
+    {
+      "scenario": "ALT-A Extend F-12, 336.4 Linnet trunk",
+      "P_head_MW": 15.9468,
+      "Q_head_Mvar": 5.4731,
+      "I_head_A": 345.7928,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 104.9447,
+      "V_min_pu": 0.9879,
+      "V_min_bus": "N4 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 52.4724,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 71.4591,
+      "losses_kW": 234.9496,
+      "mv_v_violation": false,
+      "head_limit_violation": true,
+      "P_into_development_MW": 4.1309,
+      "V_SP_pu": 0.9909
+    },
+    {
+      "scenario": "ALT-A2 Extend F-12, 477 Hawk trunk",
+      "P_head_MW": 15.9452,
+      "Q_head_Mvar": 5.4721,
+      "I_head_A": 345.7545,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 104.9331,
+      "V_min_pu": 0.9883,
+      "V_min_bus": "N4 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 52.4665,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 71.4261,
+      "losses_kW": 233.2943,
+      "mv_v_violation": false,
+      "head_limit_violation": true,
+      "P_into_development_MW": 4.1293,
+      "V_SP_pu": 0.9909
+    },
+    {
+      "scenario": "ALT-B Extend F-12 + BESS peak-shave",
+      "P_head_MW": 14.9123,
+      "Q_head_Mvar": 5.3894,
+      "I_head_A": 325.2119,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 98.6986,
+      "V_min_pu": 0.99,
+      "V_min_bus": "N4 load centre",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 49.3493,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 71.3002,
+      "losses_kW": 200.4117,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": 3.1284,
+      "V_SP_pu": 0.9926
+    },
+    {
+      "scenario": "ALT-C New dedicated feeder F-14",
+      "P_head_MW": 15.8528,
+      "Q_head_Mvar": 5.2042,
+      "I_head_A": 253.5327,
+      "head_limit_A": 329.5,
+      "head_pct_of_planning_limit": 76.9447,
+      "V_min_pu": 1.0021,
+      "V_min_bus": "F12-8",
+      "V_max_pu": 1.02,
+      "max_line_loading_pct": 38.4723,
+      "max_line": "F12 sec 1",
+      "max_trafo_loading_pct": 70.1036,
+      "losses_kW": 140.8667,
+      "mv_v_violation": false,
+      "head_limit_violation": false,
+      "P_into_development_MW": 4.1303,
+      "V_SP_pu": 1.0094
+    }
+  ],
+  "short_circuit": [
+    {
+      "name": "TS 27.6 kV bus",
+      "ikss_ka": 14.0,
+      "ip_ka": 36.081
+    },
+    {
+      "name": "F12-1",
+      "ikss_ka": 10.827,
+      "ip_ka": 25.402
+    },
+    {
+      "name": "F12-2",
+      "ikss_ka": 8.801,
+      "ip_ka": 19.572
+    },
+    {
+      "name": "F12-3",
+      "ikss_ka": 7.404,
+      "ip_ka": 15.911
+    },
+    {
+      "name": "F12-4",
+      "ikss_ka": 6.386,
+      "ip_ka": 13.4
+    },
+    {
+      "name": "F12-5",
+      "ikss_ka": 5.612,
+      "ip_ka": 11.573
+    },
+    {
+      "name": "F12-6",
+      "ikss_ka": 5.004,
+      "ip_ka": 10.184
+    },
+    {
+      "name": "F12-7",
+      "ikss_ka": 4.514,
+      "ip_ka": 9.092
+    },
+    {
+      "name": "SP",
+      "ikss_ka": 4.112,
+      "ip_ka": 8.211
+    },
+    {
+      "name": "J1",
+      "ikss_ka": 3.887,
+      "ip_ka": 7.679
+    },
+    {
+      "name": "J2",
+      "ikss_ka": 3.755,
+      "ip_ka": 7.373
+    },
+    {
+      "name": "J3",
+      "ikss_ka": 3.652,
+      "ip_ka": 7.136
+    },
+    {
+      "name": "J4",
+      "ikss_ka": 3.56,
+      "ip_ka": 6.927
+    },
+    {
+      "name": "J5",
+      "ikss_ka": 3.491,
+      "ip_ka": 6.684
+    },
+    {
+      "name": "N1 load centre",
+      "ikss_ka": 3.615,
+      "ip_ka": 6.563
+    },
+    {
+      "name": "N2 load centre",
+      "ikss_ka": 3.187,
+      "ip_ka": 5.579
+    },
+    {
+      "name": "N3 load centre",
+      "ikss_ka": 3.408,
+      "ip_ka": 6.161
+    },
+    {
+      "name": "N4 load centre",
+      "ikss_ka": 3.225,
+      "ip_ka": 5.668
+    }
+  ],
+  "bess_winter_peak_I_noBESS_A": 341.4983930860172,
+  "bess_winter_peak_I_A": 320.9352107162385,
+  "bess_winter_hours_over_limit_noBESS": 2,
+  "bess_winter_hours_over_limit": 0,
+  "bess_winter_min_soc": 0.42544292383053894,
+  "spring_reverse_flow_hours_noBESS": 5,
+  "spring_reverse_flow_hours": 0,
+  "spring_min_P_into_dev_noBESS_MW": -0.290193500455867,
+  "spring_Vmax_pu": 1.02,
+  "sag_design": {
+    "LINNET": {
+      "ruling_span_m": 42.23455143758134,
+      "H_everyday_N": 6571.94902647048,
+      "governs": "cold (bare -40 C) <= 33.3% RBS",
+      "candidate_H0_N": {
+        "everyday (bare 15 C) <= 20% RBS": 12543.17019483898,
+        "heavy loaded <= 60% RBS": 28077.979661863945,
+        "cold (bare -40 C) <= 33.3% RBS": 6571.94902647048
+      },
+      "loaded_support_T_N": 16816.368668615774,
+      "loaded_pct_rbs": 26.811854184044762,
+      "cold_pct_rbs": 33.30000008513851
+    },
+    "PIGEON": {
+      "ruling_span_m": 42.38670192407047,
+      "H_everyday_N": 2516.1861287707848,
+      "governs": "cold (bare -40 C) <= 33.3% RBS",
+      "candidate_H0_N": {
+        "everyday (bare 15 C) <= 20% RBS": 5889.010997149007,
+        "heavy loaded <= 60% RBS": 12105.324361838077,
+        "cold (bare -40 C) <= 33.3% RBS": 2516.1861287707848
+      },
+      "loaded_support_T_N": 8982.70361886576,
+      "loaded_pct_rbs": 30.504423565365453,
+      "cold_pct_rbs": 33.30000000000567
+    }
+  },
+  "sag_table": {
+    "LINNET": [
+      {
+        "conductor": "LINNET",
+        "ruling_span_m": 42.235,
+        "case": "Cold, bare, -40 C",
+        "temp_C": -40.0,
+        "w_N_per_m": 6.751,
+        "H_N": 20885.241,
+        "H_parabolic_N": 20863.473,
+        "T_support_N": 20885.727,
+        "pct_rbs": 33.3,
+        "sag_catenary_m": 0.072,
+        "sag_parabolic_m": 0.072
+      },
+      {
+        "conductor": "LINNET",
+        "ruling_span_m": 42.235,
+        "case": "Everyday, bare, 15 C",
+        "temp_C": 15.0,
+        "w_N_per_m": 6.751,
+        "H_N": 6571.949,
+        "H_parabolic_N": 6571.949,
+        "T_support_N": 6573.495,
+        "pct_rbs": 10.481,
+        "sag_catenary_m": 0.229,
+        "sag_parabolic_m": 0.229
+      },
+      {
+        "conductor": "LINNET",
+        "ruling_span_m": 42.235,
+        "case": "Max operating, bare, 75 C",
+        "temp_C": 75.0,
+        "w_N_per_m": 6.751,
+        "H_N": 1941.877,
+        "H_parabolic_N": 1941.65,
+        "T_support_N": 1947.113,
+        "pct_rbs": 3.104,
+        "sag_catenary_m": 0.776,
+        "sag_parabolic_m": 0.775
+      },
+      {
+        "conductor": "LINNET",
+        "ruling_span_m": 42.235,
+        "case": "Ice only, 0 C (max iced sag)",
+        "temp_C": 0.0,
+        "w_N_per_m": 17.821,
+        "H_N": 12011.34,
+        "H_parabolic_N": 12010.584,
+        "T_support_N": 12017.235,
+        "pct_rbs": 19.16,
+        "sag_catenary_m": 0.331,
+        "sag_parabolic_m": 0.331
+      },
+      {
+        "conductor": "LINNET",
+        "ruling_span_m": 42.235,
+        "case": "Heavy ice + wind (NESC 250B Heavy proxy)",
+        "temp_C": -17.8,
+        "w_N_per_m": 24.039,
+        "H_N": 16808.702,
+        "H_parabolic_N": 16803.322,
+        "T_support_N": 16816.369,
+        "pct_rbs": 26.812,
+        "sag_catenary_m": 0.319,
+        "sag_parabolic_m": 0.319
+      }
+    ],
+    "PIGEON": [
+      {
+        "conductor": "PIGEON",
+        "ruling_span_m": 42.387,
+        "case": "Cold, bare, -40 C",
+        "temp_C": -40.0,
+        "w_N_per_m": 3.367,
+        "H_N": 9805.663,
+        "H_parabolic_N": 9795.234,
+        "T_support_N": 9805.923,
+        "pct_rbs": 33.3,
+        "sag_catenary_m": 0.077,
+        "sag_parabolic_m": 0.077
+      },
+      {
+        "conductor": "PIGEON",
+        "ruling_span_m": 42.387,
+        "case": "Everyday, bare, 15 C",
+        "temp_C": 15.0,
+        "w_N_per_m": 3.367,
+        "H_N": 2516.186,
+        "H_parabolic_N": 2516.186,
+        "T_support_N": 2517.198,
+        "pct_rbs": 8.548,
+        "sag_catenary_m": 0.301,
+        "sag_parabolic_m": 0.3
+      },
+      {
+        "conductor": "PIGEON",
+        "ruling_span_m": 42.387,
+        "case": "Max operating, bare, 75 C",
+        "temp_C": 75.0,
+        "w_N_per_m": 3.367,
+        "H_N": 889.292,
+        "H_parabolic_N": 889.202,
+        "T_support_N": 892.156,
+        "pct_rbs": 3.03,
+        "sag_catenary_m": 0.851,
+        "sag_parabolic_m": 0.85
+      },
+      {
+        "conductor": "PIGEON",
+        "ruling_span_m": 42.387,
+        "case": "Ice only, 0 C (max iced sag)",
+        "temp_C": 0.0,
+        "w_N_per_m": 12.459,
+        "H_N": 6139.575,
+        "H_parabolic_N": 6140.086,
+        "T_support_N": 6145.253,
+        "pct_rbs": 20.869,
+        "sag_catenary_m": 0.456,
+        "sag_parabolic_m": 0.456
+      },
+      {
+        "conductor": "PIGEON",
+        "ruling_span_m": 42.387,
+        "case": "Heavy ice + wind (NESC 250B Heavy proxy)",
+        "temp_C": -17.8,
+        "w_N_per_m": 18.794,
+        "H_N": 8973.863,
+        "H_parabolic_N": 8973.29,
+        "T_support_N": 8982.704,
+        "pct_rbs": 30.504,
+        "sag_catenary_m": 0.47,
+        "sag_parabolic_m": 0.47
+      }
+    ]
+  },
+  "clearance_min_margin_m": 4.564539889034924,
+  "clearance_all_pass": true,
+  "poles_total": 53,
+  "poles_by_structure": {
+    "TANGENT": 47,
+    "DEAD-END": 3,
+    "SMALL ANGLE": 2,
+    "SMALL ANGLE + BRANCH TAP": 1
+  },
+  "poles_flagged": [
+    "T001",
+    "T015",
+    "T024",
+    "T039",
+    "B008",
+    "B015"
+  ],
+  "pole_max_util_unflagged": 0.5233030575106967,
+  "tangent_util_max": 0.5233030575106967,
+  "catenary_parabola_err_pct_at": {
+    "20": 0.0002413781961766568,
+    "118": 0.008445487169023264,
+    "216": 0.02830895252904662,
+    "314": 0.05982343714964496,
+    "413": 0.10297571653441816,
+    "511": 0.15774769061768276
+  },
+  "voltage_level_comparison": [
+    {
+      "V_kV": 8.32,
+      "I_A": 301.677,
+      "dV_pct": 18.694,
+      "loss_kW": 539.677
+    },
+    {
+      "V_kV": 13.8,
+      "I_A": 181.881,
+      "dV_pct": 6.795,
+      "loss_kW": 196.165
+    },
+    {
+      "V_kV": 27.6,
+      "I_A": 90.94,
+      "dV_pct": 1.699,
+      "loss_kW": 49.041
+    },
+    {
+      "V_kV": 44.0,
+      "I_A": 57.044,
+      "dV_pct": 0.668,
+      "loss_kW": 19.296
+    }
+  ],
+  "residential_transformers": [
+    {
+      "subdivision": "N1",
+      "homes": 80,
+      "homes_per_tx": 6,
+      "n_padmounts": 14,
+      "tx_kVA": 50,
+      "phase": 1,
+      "riser_at": "J1"
+    },
+    {
+      "subdivision": "N2",
+      "homes": 120,
+      "homes_per_tx": 6,
+      "n_padmounts": 20,
+      "tx_kVA": 50,
+      "phase": 1,
+      "riser_at": "J5"
+    },
+    {
+      "subdivision": "N3",
+      "homes": 80,
+      "homes_per_tx": 6,
+      "n_padmounts": 14,
+      "tx_kVA": 50,
+      "phase": 1,
+      "riser_at": "J3"
+    },
+    {
+      "subdivision": "N4",
+      "homes": 150,
+      "homes_per_tx": 6,
+      "n_padmounts": 25,
+      "tx_kVA": 50,
+      "phase": 2,
+      "riser_at": "J4"
+    }
+  ]
+}

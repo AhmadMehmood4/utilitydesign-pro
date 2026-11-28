@@ -1,0 +1,41 @@
+{
+ "status": "SUCCESS",
+ "total_s": 106.8,
+ "stages": [
+  {
+   "stage": "design basis + asset model (design_basis.json, experiment span38)",
+   "seconds": 0.18,
+   "status": "ok"
+  },
+  {
+   "stage": "engineering studies: mechanics, power flow, short circuit, BESS",
+   "seconds": 23.84,
+   "status": "ok"
+  },
+  {
+   "stage": "engineering schedules + asset workbook",
+   "seconds": 0.18,
+   "status": "ok"
+  },
+  {
+   "stage": "GeoPackage",
+   "seconds": 6.49,
+   "status": "ok"
+  },
+  {
+   "stage": "DXF drawings + PDF exports (16 sheets)",
+   "seconds": 22.71,
+   "status": "ok"
+  },
+  {
+   "stage": "economics: cost estimate, lifecycle, feasibility, decision, workbooks",
+   "seconds": 53.36,
+   "status": "ok"
+  },
+  {
+   "stage": "manifest",
+   "seconds": 0.02,
+   "status": "ok"
+  }
+ ]
+}

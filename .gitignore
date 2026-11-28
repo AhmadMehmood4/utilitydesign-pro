@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# virtual environments
+.venv/
+venv/
+env/
+# QGIS / SQLite transient files
+*.gpkg-shm
+*.gpkg-wal
+*.qgs~
+*.qgz~
+gis/cedar_ridge_phase1.qgz
+gis/cedar_ridge_phase1.qgs
+# CAD backups / lock files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# scratch
+outputs/_tmp*
+experiments/*/
+!experiments/configs/
+!experiments/span38/
+# Phase 4 app
+.streamlit/secrets.toml
+experiments/ptest-*/
+*.build.lock
+# Temporary Excel files
+~$*.xlsx
+
+# Local credentials and validation
+.env
+.env.*
+outputs/econ/excel_native_validation.json
+*.log

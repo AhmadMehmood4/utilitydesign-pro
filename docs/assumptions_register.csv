@@ -1,0 +1,40 @@
+id,parameter,value,units,source,source_date_or_revision,applicability,status,limitations
+ASM-S01,Nominal primary voltage,27.6,kV,IESO York Region planning letter (2017) - 27.6 kV distribution in Markham area,2017,Voltage class choice,VERIFIED (context),Hypothetical LDC; actual feeder voltage depends on host utility
+ASM-S02,Source Ik''max at TS 27.6 kV bus,14.0,kA,Assumption,-,Short-circuit study,ASSUMED,Obtain from host LDC / IESO
+ASM-S02b,Source X/R,15.0,-,Assumption,-,Short-circuit peak current,ASSUMED,
+ASM-S03,TS bus voltage set-point,1.02,pu,Assumption,-,Power flow,ASSUMED,No regulator/LTC modelled
+ASM-S04,MV planning voltage band,0.95-1.05,pu,Planning assumption; CSA C235:19 governs voltage ranges at the point of connection (paywalled),C235:19,Voltage screening,ASSUMED,Not a CSA value
+ASM-S05,F-12/F-14 planning limit,329.5,A,50.0% of conductor ampacity - loop-tie contingency rationale,-,Feeder capacity screening,ASSUMED,"Not a breaker rating, not a protective setting; utility-specific"
+ASM-S06,F-12/F-14 emergency limit,659.0,A,100% of conductor ampacity,-,Reporting only,ASSUMED,Seasonal/emergency ratings not modelled
+ASM-S07,F-12 breaker continuous rating,not known,A,-,-,Not modelled,UNKNOWN,Must be obtained from host LDC
+ASM-F01,F-12 existing peak (yr 0),10.0,MW,Assumption,-,Load forecast,ILLUSTRATIVE,
+ASM-L05,Existing-load growth,0.015,1/yr,Assumption,-,Year-10 scenarios,ILLUSTRATIVE,Sensitivity 2%/yr in BESS study
+ASM-L01,Residential diversified demand D(n),3.5 + 6.5/sqrt(n),kW/home,Illustrative coincidence curve,-,Padmount + feeder loads,ILLUSTRATIVE,Replace with LDC design standard / AMI data
+ASM-L02,Home EV charger / coincidence,7.2 / 0.25,kW / -,Assumption,-,Loads,ASSUMED,
+ASM-L03,EV penetration phase 1 / build-out,0.2 / 0.6,-,Assumption,-,Loads,ASSUMED,
+ASM-L04,DCFC hub chargers / kW / coincidence,4->8 / 150 / 0.85,- / kW / -,Assumption,-,Loads,ASSUMED,No EVEMS modelled
+ASM-L06,Hourly load and PV shapes,profiles.json,pu,Illustrative,-,24 h / BESS studies,ILLUSTRATIVE,Not metered data
+ASM-D01,PV-1 rating,2.0,MWac,Proponent assumption,-,DER studies,ILLUSTRATIVE,Unity pf; no Volt-VAr
+ASM-D02,BESS-1 power / energy,1.0 / 4.0,MW / MWh,Assumption,-,ALT-B,ILLUSTRATIVE,
+ASM-D03,BESS SOC window / round-trip efficiency,0.1-0.95 / 0.88,- / -,Typical Li-ion assumption,-,ALT-B,ASSUMED,No degradation model beyond energy-fade case
+ASM-N02,F-12 representation,"8 x 1.0 km, uniform load",-,Modelling simplification,-,Power flow,ASSUMED,Real F-12 topology unknown
+ASM-N04,UG loop electrical equivalent length,entry + perimeter/8,m,Voltage-drop equivalent of open loop with mid NOP,-,Power flow,METHOD,Loss equivalence differs slightly
+ASM-N05,Padmount 3-ph transformer impedances,5.0-5.75 %,%,Typical,-,Power flow,TYPICAL,Verify with utility stock specs
+ASM-N06,PV / BESS step-up ratings,2500 / 1500,kVA,Assumption,-,Power flow,ASSUMED,
+ASM-C01,"ACSR conductor data (dia, mass, RBS, R, ampacity)",see conductors_southwire.json,SI,"Southwire SPEC 80100 ACSR, rev 1.000.024 (web, accessed 2026-11-25) + Southwire ACSR catalogue sheet (PDF dated 2012-04-19)",2026-11-25 access,All,VERIFIED (manufacturer),"Ampacity at 75 C cond, 25 C amb, 0.61 m/s wind, sun"
+ASM-C02,"ACSR GMR, final modulus, thermal coefficient",see conductors_southwire.json,SI,Typical industry values,-,"Reactance, sag-tension",TYPICAL,Not on cited sheets; obtain stress-strain data
+ASM-C05,1/0 Al 28 kV TRXLPE cable R/X/C/ampacity,0.64/0.16/180/190,"ohm/km, nF/km, A",Typical,-,Power flow,TYPICAL,Verify with manufacturer + installation conditions
+ASM-G01,Maximum span,45.0,m,Design assumption (urban arterial distribution),-,Pole placement,ASSUMED,
+ASM-G02,Phase spacing (GMD basis),"[0.76, 0.76, 1.52]",m,Crossarm geometry assumption,-,Reactance; framing drawings,ASSUMED,
+ASM-G03,Road corridor geometry,"26.0 m allowance, pole line 11.0 m from CL",m,Illustrative,-,GIS/CAD,ILLUSTRATIVE,Not a municipal standard
+ASM-G04,Terrain,flat (baseline); synthetic (sensitivity),m,Assumption,-,Clearance,ASSUMED,No survey
+ASM-M01,Heavy loading case (ice / wind / temp / k),12.7 mm / 190.0 Pa / -17.8 C / 4.38 N/m,-,NESC (ANSI C2) Rule 250B Heavy district - PROXY,NESC,"Sag-tension, pole loads",PROXY,CSA C22.3 No. 1 loading not verified (paywalled)
+ASM-M02,Max operating temperature for sag,75.0,degC,Ampacity basis temperature,-,Clearance,ASSUMED,
+ASM-M05,Tension limits loaded / everyday / cold,60.0 / 20.0 / 33.3,% RBS,60% NESC-style proxy; others design assumptions,-,Stringing tension,PROXY / ASSUMED,
+ASM-M07,Min. phase-to-ground clearance (screening),6.0,m,PLACEHOLDER,-,Clearance screen,PLACEHOLDER,Replace with CSA C22.3 No. 1 value
+ASM-M08,Min. neutral-to-ground clearance (screening),6.0,m,PLACEHOLDER (conservatively equal to phase),-,Clearance screen,PLACEHOLDER,CSA gives separate values - not verified
+ASM-P01,Pole: length / GL circumference / fibre stress,13.72 / 1.016 / 41.4,m / m / MPa,Assumed; 41.4 MPa = ANSI O5.1 designated stress for WRC (not verified),-,Pole screening,ASSUMED,Class dimensions not verified
+ASM-P02,Load factors wind / tension / vertical; wood strength factor,2.5 / 1.65 / 1.5; 0.65,-,NESC Grade B style - PROXY,NESC,Pole screening,PROXY,CSA C22.3 No. 1 factors not verified
+ASM-P03,Setting depth rule,10% of length + 0.61 m,-,Rule of thumb,-,Pole heights,ASSUMED,Geotechnical design required
+ASM-P06,Structure classification thresholds,2.0 / 15.0 / 60.0,deg,Design assumption,-,Framing,ASSUMED,
+ASM-P07,Guy strand RBS / guy strength factor / lead:height,68.5 / 0.9 / 1.0,kN / - / -,3/8 in EHS typical; factor NESC-style PROXY,-,Guying screen,TYPICAL / PROXY,Anchor capacity not assessed

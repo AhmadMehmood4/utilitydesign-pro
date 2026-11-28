@@ -1,0 +1,60 @@
+{
+  "_note": "Regression baseline captured from the Phase 1 run of udp.studies (2026-11-25). It guards against unintended changes; it is NOT an independent verification of correctness.",
+  "powerflow": {
+    "S0 Existing F-12 only": {
+      "I_head_A": 218.047547432281,
+      "V_min_pu": 1.0046135286861235,
+      "losses_kW": 66.20657142497643
+    },
+    "S1 Phase 1 winter peak": {
+      "I_head_A": 276.7849748848743,
+      "V_min_pu": 0.9955986585711766,
+      "losses_kW": 144.4019623197073
+    },
+    "S2 Build-out winter peak (yr 10)": {
+      "I_head_A": 345.79282015262135,
+      "V_min_pu": 0.9878758954111564,
+      "losses_kW": 234.94958314833121
+    },
+    "S3 Build-out + BESS 1 MW peak-shave": {
+      "I_head_A": 325.21193630679846,
+      "V_min_pu": 0.9900222891965625,
+      "losses_kW": 200.41172656776044
+    },
+    "S4 Light load (30%) + PV 2 MW": {
+      "I_head_A": 42.93642506623471,
+      "V_min_pu": 1.0168545147497154,
+      "losses_kW": 7.978097502850903
+    },
+    "S5 Light load (30%) + PV 2 MW + BESS charging 1 MW": {
+      "I_head_A": 61.52920960299027,
+      "V_min_pu": 1.0152008288310461,
+      "losses_kW": 10.062207688085426
+    },
+    "ALT-A Extend F-12, 336.4 Linnet trunk": {
+      "I_head_A": 345.79282015262135,
+      "V_min_pu": 0.9878758954111564,
+      "losses_kW": 234.94958314833121
+    },
+    "ALT-A2 Extend F-12, 477 Hawk trunk": {
+      "I_head_A": 345.7545069786937,
+      "V_min_pu": 0.9883216835723373,
+      "losses_kW": 233.29426662222505
+    },
+    "ALT-B Extend F-12 + BESS peak-shave": {
+      "I_head_A": 325.21193630679846,
+      "V_min_pu": 0.9900222891965625,
+      "losses_kW": 200.41172656776044
+    },
+    "ALT-C New dedicated feeder F-14": {
+      "I_head_A": 253.53273613059696,
+      "V_min_pu": 1.002076388762099,
+      "losses_kW": 140.86667719303864
+    }
+  },
+  "sag_H_everyday_N": {
+    "LINNET": 6571.94902647048,
+    "PIGEON": 2516.1861287707848
+  },
+  "poles_total": 53
+}

@@ -1,0 +1,170 @@
+{
+  "UDP_Engineering_Cost_Estimate.xlsx": [
+    [
+      "12 Summary",
+      "I6",
+      16022329.106375469,
+      "WB1 total base ALT-A"
+    ],
+    [
+      "12 Summary",
+      "I7",
+      16341745.640451802,
+      "WB1 total base ALT-A2"
+    ],
+    [
+      "12 Summary",
+      "I8",
+      20462989.130957145,
+      "WB1 total base ALT-B"
+    ],
+    [
+      "12 Summary",
+      "I9",
+      33662838.56885405,
+      "WB1 total base ALT-C"
+    ],
+    [
+      "12 Summary",
+      "B11",
+      "RECONCILED",
+      "WB1 reconciliation flag"
+    ]
+  ],
+  "UDP_Lifecycle_Economic_Analysis.xlsx": [
+    [
+      "CF REF-ALT-A",
+      "B17",
+      18402304.990624417,
+      "PV REF"
+    ],
+    [
+      "CF ALT-A2",
+      "B17",
+      18774997.650055196,
+      "PV ALT-A2"
+    ],
+    [
+      "CF ALT-C",
+      "B17",
+      30265647.60663454,
+      "PV ALT-C"
+    ],
+    [
+      "CF Staged 1-4",
+      "B17",
+      31903697.21309439,
+      "PV STAGED BESS 1/4"
+    ],
+    [
+      "CF Staged 1.5-4",
+      "B17",
+      31140418.521990992,
+      "PV STAGED BESS 1.5/4"
+    ],
+    [
+      "CF Staged 1.5-6",
+      "B17",
+      31883887.644559406,
+      "PV STAGED BESS 1.5/6"
+    ],
+    [
+      "CF Staged 2-4",
+      "B17",
+      30028702.896780282,
+      "PV STAGED BESS 2/4"
+    ],
+    [
+      "CF Staged 2-8",
+      "B17",
+      31724594.67376086,
+      "PV STAGED BESS 2/8"
+    ],
+    [
+      "09 LCC Comparison",
+      "D17",
+      "ALT-C",
+      "preferred strategy"
+    ],
+    [
+      "09 LCC Comparison",
+      "D18",
+      "RECONCILED",
+      "WB2 reconciliation flag"
+    ],
+    [
+      "04 Load Forecast",
+      "E38",
+      8.0,
+      "need year"
+    ],
+    [
+      "06 BESS Design Space",
+      "D44",
+      8.0,
+      "last BESS year 1/4"
+    ],
+    [
+      "06 BESS Design Space",
+      "D45",
+      10.0,
+      "last BESS year 1.5/4"
+    ],
+    [
+      "06 BESS Design Space",
+      "D46",
+      10.0,
+      "last BESS year 1.5/6"
+    ],
+    [
+      "06 BESS Design Space",
+      "D47",
+      13.0,
+      "last BESS year 2/4"
+    ],
+    [
+      "06 BESS Design Space",
+      "D48",
+      13.0,
+      "last BESS year 2/8"
+    ]
+  ],
+  "UDP_Project_Planning.xlsx": [
+    [
+      "02 Schedule",
+      "C34",
+      135.0,
+      "project duration (weeks)"
+    ],
+    [
+      "02 Schedule",
+      "C36",
+      "RECONCILED",
+      "CPM reconciliation flag"
+    ],
+    [
+      "06 RACI",
+      "C34",
+      "OK",
+      "exactly one Accountable per activity"
+    ],
+    [
+      "14 Cost-Schedule Control",
+      "B7",
+      31809320.39906636,
+      "project control budget (BAC)"
+    ],
+    [
+      "14 Cost-Schedule Control",
+      "B9",
+      "BRIDGE OK",
+      "WB1 -> BAC cost bridge"
+    ],
+    [
+      "03 Gantt",
+      "B3",
+      "Timeline OK: 135 of 208 weeks shown",
+      "Gantt horizon / overflow flag"
+    ]
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "library_id": "PHASE1-TYPICAL",
+    "description": "FROZEN Phase 1 typical catalogue values, retained only to reproduce Phase 1 results in the legacy regression test. Superseded by conductors_southwire.json."
+  },
+  "conductors": {
+    "RAVEN": {
+      "size": "1/0 AWG",
+      "stranding": "6/1",
+      "diameter_m": 0.0101092,
+      "area_m2": 6.24e-05,
+      "mass_kg_per_m": 0.215932016,
+      "rbs_N": 19483.2036,
+      "r_ac75_ohm_per_km": 0.6655,
+      "gmr_m": 0.001359408,
+      "ampacity_A": 242,
+      "e_final_Pa": 79300000000.0,
+      "alpha_per_C": 1.91e-05
+    },
+    "PIGEON": {
+      "size": "3/0 AWG",
+      "stranding": "6/1",
+      "diameter_m": 0.0127508,
+      "area_m2": 9.92e-05,
+      "mass_kg_per_m": 0.343318512,
+      "rbs_N": 29447.2164,
+      "r_ac75_ohm_per_km": 0.4204,
+      "gmr_m": 0.0015544800000000002,
+      "ampacity_A": 315,
+      "e_final_Pa": 79300000000.0,
+      "alpha_per_C": 1.91e-05
+    },
+    "LINNET": {
+      "size": "336.4 kcmil",
+      "stranding": "26/7",
+      "diameter_m": 0.018288,
+      "area_m2": 0.000198,
+      "mass_kg_per_m": 0.6884228160000001,
+      "rbs_N": 62719.902,
+      "r_ac75_ohm_per_km": 0.2059,
+      "gmr_m": 0.00740664,
+      "ampacity_A": 529,
+      "e_final_Pa": 74500000000.0,
+      "alpha_per_C": 1.89e-05
+    },
+    "HAWK": {
+      "size": "477 kcmil",
+      "stranding": "26/7",
+      "diameter_m": 0.0217932,
+      "area_m2": 0.000281,
+      "mass_kg_per_m": 0.975935328,
+      "rbs_N": 86740.29000000001,
+      "r_ac75_ohm_per_km": 0.1452,
+      "gmr_m": 0.00880872,
+      "ampacity_A": 659,
+      "e_final_Pa": 74500000000.0,
+      "alpha_per_C": 1.89e-05
+    }
+  }
+}

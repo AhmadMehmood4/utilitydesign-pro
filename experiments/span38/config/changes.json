@@ -1,0 +1,12 @@
+[
+ {
+  "pid": "max_span",
+  "group": "Mechanical",
+  "label": "Maximum pole span",
+  "unit": "m",
+  "baseline": 45.0,
+  "new": 38.0,
+  "scale": 1.0,
+  "target": "basis"
+ }
+]

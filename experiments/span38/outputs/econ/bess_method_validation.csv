@@ -1,0 +1,17 @@
+p_MW,e_MWh,analytic_pass,simulation_pass,agree,sim_worst_margin_A
+0.25,0.5,False,False,True,-10.060618596054098
+0.25,1.0,False,False,True,-7.993157734001215
+0.25,2.0,False,False,True,-7.993157734001215
+0.25,4.0,False,False,True,-7.993157734001215
+0.5,0.5,False,False,True,-13.043750063966227
+0.5,1.0,False,False,True,-7.030230577043426
+0.5,2.0,False,False,True,-2.938327737116765
+0.5,4.0,False,False,True,-2.938327737116765
+0.75,0.5,False,False,True,-13.043750063966227
+0.75,1.0,False,False,True,-9.686344651505124
+0.75,2.0,True,True,True,2.049099055425188
+0.75,4.0,True,True,True,2.049099055425188
+1.0,0.5,False,False,True,-13.043750063966227
+1.0,1.0,False,False,True,-9.686344651505124
+1.0,2.0,True,True,True,0.702188691528761
+1.0,4.0,True,True,True,6.967824002570751

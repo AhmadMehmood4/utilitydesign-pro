@@ -1,0 +1,34 @@
+category,item,quantity,unit,basis,note
+Poles,"45 ft wood pole, assumed strength (GL circumference 1.016 m) - class TBC",53.0,ea,CALC,One per scheduled pole location (tap structure shared by trunk and branch)
+OH conductor,336.4 kcmil ACSR 'Linnet' - phase,4809.4,m,CALC,3 phases x 1603.1 m route (horizontal span length; no sag/jumper allowance)
+OH conductor,"336.4 kcmil ACSR 'Linnet' - sag, jumpers, dead-end loops",96.2,m,ALLOW,2% allowance on phase length - placeholder
+OH conductor,3/0 AWG ACSR 'Pigeon' - phase,1779.9,m,CALC,3 phases x 593.3 m route (horizontal span length; no sag/jumper allowance)
+OH conductor,"3/0 AWG ACSR 'Pigeon' - sag, jumpers, dead-end loops",35.6,m,ALLOW,2% allowance on phase length - placeholder
+OH conductor,3/0 AWG ACSR 'Pigeon' - neutral,2196.4,m,CALC,One neutral on all spans
+Framing assemblies,Tangent assembly (crossarm + 3 pin/post insulators + neutral bracket),47.0,ea,ASSEMBLY,One per TANGENT pole
+Framing assemblies,Small-angle assembly (double crossarm + 3 post insulators),3.0,ea,ASSEMBLY,One per SMALL ANGLE pole (incl. tap pole)
+Framing assemblies,Dead-end assembly (double crossarm + 3 polymer strain insulators),3.0,ea,ASSEMBLY,One per DEAD-END / LARGE ANGLE pole
+Framing assemblies,Branch tap dead-end on trunk pole (3 strain insulators + jumpers),1.0,ea,ASSEMBLY,Tap structure at J2
+Insulators,"Pin/post insulators, 27.6 kV class",150.0,ea,ASSEMBLY,3 per tangent/small-angle pole
+Insulators,"Polymer strain (dead-end) insulators, 27.6 kV class",12.0,ea,ASSEMBLY,3 per dead-end + 3 per tap; double dead-end at line-through strain poles not included
+Crossarms,Crossarm 2.44 m (8 ft),59.0,ea,ASSEMBLY,1 tangent; 2 angle/dead-end
+Guying,"Down guy, 3/8 in EHS steel strand (typical), lead/height 1.0",12.0,ea,CALC,Count from mechanical screening (n_guys); length below
+Guying,Guy strand length,213.5,m,CALC,sqrt(h^2 + lead^2) = 16.2 m per guy + 10% allowance
+Guying,Guy anchor (type TBD - geotechnical input needed),12.0,ea,CALC,One anchor per guy (no shared anchors assumed)
+UG cable,1/0 AWG Al 28 kV TRXLPE (typical) - residential loops,6486.6,m,CALC,Route length incl. both riser legs
+UG cable,1/0 AWG Al 28 kV TRXLPE (typical) - 3-ph services (3 single-core),2355.0,m,CALC,3 x straight-line route length
+UG cable,Cable slack / terminations allowance,442.1,m,ALLOW,5.0% of the above
+Transformers,"3-ph padmount (commercial/EV), 500 kVA",1.0,ea,CALC,TX-SCHOOL
+Transformers,"3-ph padmount (commercial/EV), 1000 kVA",1.0,ea,CALC,TX-PLAZA
+Transformers,"3-ph padmount (commercial/EV), 1500 kVA",1.0,ea,CALC,TX-EVHUB
+Transformers,"3-ph step-up (DER), 1500 kVA",1.0,ea,CALC,TX-BESS
+Transformers,"3-ph step-up (DER), 2500 kVA",1.0,ea,CALC,TX-PV
+Transformers,"Residential padmount, 50 kVA",73.0,ea,CALC,"TX-N1-01, TX-N1-02, TX-N1-03, TX-N1-04..."
+Switching / protection (conceptual),"28 kV padmounted switchgear, 2 load-break + 2 fused ways (conceptual)",1.0,ea,CALC,PMS-J2
+Switching / protection (conceptual),"28 kV padmounted switchgear, 2 load-break + 4 fused ways (conceptual)",1.0,ea,CALC,PMS-J4
+Switching / protection (conceptual),3-ph gang-operated load-break switch (development isolation / ALT-C tie),1.0,ea,CALC,SW-SP
+Switching / protection (conceptual),Normally-open point in UG loop (padmount switching),4.0,ea,CALC,"NOP-N1, NOP-N2, NOP-N3, NOP-N4"
+Switching / protection (conceptual),"Pad-mounted DER interconnection recloser (PV + BESS), fed from PMS-J4",1.0,ea,CALC,REC-DER
+Switching / protection (conceptual),Riser pole: 3-ph fused cutouts + surge arresters + cable terminations,5.0,ea,CALC,"FCO-J1, FCO-J2, FCO-J3, FCO-J4, FCO-J5"
+Riser,Riser pole cable guard + terminations set,5.0,ea,ASSEMBLY,One per riser pole
+Grounding,Pole grounds (driven rod + ground wire),53.0,ea,ALLOW,Placeholder: one per pole; actual grounding design not performed

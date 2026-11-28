@@ -1,0 +1,217 @@
+{
+  "engine": "/usr/bin/soffice",
+  "tolerance_rel": 1e-06,
+  "workbooks": {
+    "UDP_Engineering_Cost_Estimate.xlsx": {
+      "formulas": 899,
+      "checks": [
+        {
+          "label": "WB1 total base ALT-A",
+          "cell": "12 Summary!I6",
+          "excel": 16022329.1063755,
+          "python": 16022329.106375469,
+          "pass": true
+        },
+        {
+          "label": "WB1 total base ALT-A2",
+          "cell": "12 Summary!I7",
+          "excel": 16341745.6404518,
+          "python": 16341745.640451802,
+          "pass": true
+        },
+        {
+          "label": "WB1 total base ALT-B",
+          "cell": "12 Summary!I8",
+          "excel": 20462989.1309572,
+          "python": 20462989.130957145,
+          "pass": true
+        },
+        {
+          "label": "WB1 total base ALT-C",
+          "cell": "12 Summary!I9",
+          "excel": 33662838.5688541,
+          "python": 33662838.56885405,
+          "pass": true
+        },
+        {
+          "label": "WB1 reconciliation flag",
+          "cell": "12 Summary!B11",
+          "excel": "RECONCILED",
+          "python": "RECONCILED",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "UDP_Lifecycle_Economic_Analysis.xlsx": {
+      "formulas": 4794,
+      "checks": [
+        {
+          "label": "PV REF",
+          "cell": "CF REF-ALT-A!B17",
+          "excel": 18402304.9906244,
+          "python": 18402304.990624417,
+          "pass": true
+        },
+        {
+          "label": "PV ALT-A2",
+          "cell": "CF ALT-A2!B17",
+          "excel": 18774997.6500552,
+          "python": 18774997.650055196,
+          "pass": true
+        },
+        {
+          "label": "PV ALT-C",
+          "cell": "CF ALT-C!B17",
+          "excel": 30265647.6066345,
+          "python": 30265647.60663454,
+          "pass": true
+        },
+        {
+          "label": "PV STAGED BESS 1/4",
+          "cell": "CF Staged 1-4!B17",
+          "excel": 31903697.2130944,
+          "python": 31903697.21309439,
+          "pass": true
+        },
+        {
+          "label": "PV STAGED BESS 1.5/4",
+          "cell": "CF Staged 1.5-4!B17",
+          "excel": 31140418.521991,
+          "python": 31140418.521990992,
+          "pass": true
+        },
+        {
+          "label": "PV STAGED BESS 1.5/6",
+          "cell": "CF Staged 1.5-6!B17",
+          "excel": 31883887.6445594,
+          "python": 31883887.644559406,
+          "pass": true
+        },
+        {
+          "label": "PV STAGED BESS 2/4",
+          "cell": "CF Staged 2-4!B17",
+          "excel": 30028702.8967803,
+          "python": 30028702.896780282,
+          "pass": true
+        },
+        {
+          "label": "PV STAGED BESS 2/8",
+          "cell": "CF Staged 2-8!B17",
+          "excel": 31724594.6737609,
+          "python": 31724594.67376086,
+          "pass": true
+        },
+        {
+          "label": "preferred strategy",
+          "cell": "09 LCC Comparison!D17",
+          "excel": "ALT-C",
+          "python": "ALT-C",
+          "pass": true
+        },
+        {
+          "label": "WB2 reconciliation flag",
+          "cell": "09 LCC Comparison!D18",
+          "excel": "RECONCILED",
+          "python": "RECONCILED",
+          "pass": true
+        },
+        {
+          "label": "need year",
+          "cell": "04 Load Forecast!E38",
+          "excel": 8,
+          "python": 8.0,
+          "pass": true
+        },
+        {
+          "label": "last BESS year 1/4",
+          "cell": "06 BESS Design Space!D44",
+          "excel": 8,
+          "python": 8.0,
+          "pass": true
+        },
+        {
+          "label": "last BESS year 1.5/4",
+          "cell": "06 BESS Design Space!D45",
+          "excel": 10,
+          "python": 10.0,
+          "pass": true
+        },
+        {
+          "label": "last BESS year 1.5/6",
+          "cell": "06 BESS Design Space!D46",
+          "excel": 10,
+          "python": 10.0,
+          "pass": true
+        },
+        {
+          "label": "last BESS year 2/4",
+          "cell": "06 BESS Design Space!D47",
+          "excel": 13,
+          "python": 13.0,
+          "pass": true
+        },
+        {
+          "label": "last BESS year 2/8",
+          "cell": "06 BESS Design Space!D48",
+          "excel": 13,
+          "python": 13.0,
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "UDP_Project_Planning.xlsx": {
+      "formulas": 3210,
+      "checks": [
+        {
+          "label": "project duration (weeks)",
+          "cell": "02 Schedule!C34",
+          "excel": 135,
+          "python": 135.0,
+          "pass": true
+        },
+        {
+          "label": "CPM reconciliation flag",
+          "cell": "02 Schedule!C36",
+          "excel": "RECONCILED",
+          "python": "RECONCILED",
+          "pass": true
+        },
+        {
+          "label": "exactly one Accountable per activity",
+          "cell": "06 RACI!C34",
+          "excel": "OK",
+          "python": "OK",
+          "pass": true
+        },
+        {
+          "label": "project control budget (BAC)",
+          "cell": "14 Cost-Schedule Control!B7",
+          "excel": 31809320.3990664,
+          "python": 31809320.39906636,
+          "pass": true
+        },
+        {
+          "label": "WB1 -> BAC cost bridge",
+          "cell": "14 Cost-Schedule Control!B9",
+          "excel": "BRIDGE OK",
+          "python": "BRIDGE OK",
+          "pass": true
+        },
+        {
+          "label": "Gantt horizon / overflow flag",
+          "cell": "03 Gantt!B3",
+          "excel": "Timeline OK: 135 of 208 weeks shown",
+          "python": "Timeline OK: 135 of 208 weeks shown",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    }
+  },
+  "overall": "PASS"
+}

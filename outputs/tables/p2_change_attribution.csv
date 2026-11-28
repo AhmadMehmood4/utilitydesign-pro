@@ -1,0 +1,16 @@
+step,scenario,I_max_head_A,V_min_pu,losses_kW
+0 Phase 1 inputs (frozen),S2,345.793,0.98788,234.95
+0 Phase 1 inputs (frozen),S4,42.936,1.01685,7.98
+0 Phase 1 inputs (frozen),ALT-C,253.533,1.00208,140.87
+1 + Southwire conductor data,S2,345.726,0.98815,231.65
+1 + Southwire conductor data,S4,42.936,1.01687,7.93
+1 + Southwire conductor data,ALT-C,253.506,1.00223,139.03
+2 + UG equivalent lengths from loop geometry,S2,346.867,0.98818,232.5
+2 + UG equivalent lengths from loop geometry,S4,44.196,1.0165,8.14
+2 + UG equivalent lengths from loop geometry,ALT-C,253.506,1.00223,138.73
+3 + PV/BESS step-up transformers modelled,S2,346.867,0.98818,232.5
+3 + PV/BESS step-up transformers modelled,S4,45.59,1.01612,23.75
+3 + PV/BESS step-up transformers modelled,ALT-C,253.506,1.00223,138.73
+4 Phase 2 basis (complete),S2,346.867,0.98818,232.5
+4 Phase 2 basis (complete),S4,45.59,1.01612,23.75
+4 Phase 2 basis (complete),ALT-C,253.506,1.00223,138.73

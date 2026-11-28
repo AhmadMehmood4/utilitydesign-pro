@@ -1,0 +1,60 @@
+QGIS 3.44.14-Solothurn  |  GDAL 3.13.3  |  PROJ ?.?
+Project file: ./gis/cedar_ridge_phase2.qgz
+read ok: True
+Project CRS: Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E) | valid True | type 6 | map units 0 | authid ''
+Ellipsoid: NONE | distance units 0 | area units 0
+Coordinate display type: 0
+Project CRS WKT:
+  PROJCRS["Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)",BASEGEOGCRS["Notional geodetic frame (GRS 1980) - mathematical device only",DATUM["Notional datum based on GRS 1980 ellipsoid",ELLIPSOID["GRS 1980",6378137,298.257222101]],UNIT["degree",0.0174532925199433]],CONVERSION["unknown",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",1,ID["EPSG",8805]],PARAMETER["False easting",0,ID["EPSG",8806]],PARAMETER["False northing",0,ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east],AXIS["(N)",north],UNIT["metre",1]]
+
+Layers:
+  27.6 kV OH primary (proposed)                 valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  27.6 kV UG primary (proposed)                 valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  ALT-C new feeder F-14 (schematic)             valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Annotation notes                              valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Branch loading S2 [% ampacity]                valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Bus voltage S2 [pu]                           valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Commercial loads                              valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Development boundary                          valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  EV charging hub                               valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Existing feeder F-12 (schematic)              valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Feeder results (all scenarios, table)         valid=True spatial=False crs='' same=False
+  Guying screening                              valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Indicative residential lots                   valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Pole utilization (unguyed, factored)          valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Poles by structure type                       valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Preliminary down guys (screening)             valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Residential subdivisions                      valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Road allowances (26 m)                        valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Road centrelines                              valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Scenario catalogue (table)                    valid=True spatial=False crs='' same=False
+  Solar PV and BESS sites                       valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Span clearance margin vs 6.0 m PLACEHOLDER    valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Span lengths (labels)                         valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Switching / protection (conceptual)           valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Transformer loading at build-out [% nameplate valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+  Transformers                                  valid=True spatial=True crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' same=True
+
+gpkg_spatial_ref_sys:
+  (-1, 'Undefined Cartesian SRS', 'NONE', -1, 'undefined')
+  (0, 'Undefined geographic SRS', 'NONE', 0, 'undefined')
+  (4326, 'WGS 84 geodetic', 'EPSG', 4326, 'GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG",')
+  (100000, 'Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)', 'NONE', 100000, 'PROJCS["Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)",GEOGCS["Not')
+
+Layout map items:
+  UDP-GIS-L01 Overall utility infrastructu crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:10000
+  UDP-GIS-L02 Overhead 27.6 kV distributio crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:8000
+  UDP-GIS-L03 Utility pole and span arrang crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:2500
+  UDP-GIS-L04 Underground 27.6 kV distribu crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:7000
+  UDP-GIS-L05 Solar PV, BESS and EV chargi crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:3000
+  UDP-GIS-L06 Pole mechanical loading and  crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:9000
+  UDP-GIS-L07 Electrical voltage and equip crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:10000
+  UDP-GIS-L08 Dedicated feeder F-14 altern crs='Cedar Ridge Site Grid (hypothetical; local TM, notional origin 0N 0E)' scale=1:10000
+
+Transform site grid -> EPSG:4326 (QGIS needs this internally for CRS bounds / full extent):
+  OK  (1600, 640) -> (0.014373, 0.005788)  [notional lat/lon - NOT a real location]
+Canvas full extent: -317.0,-825.0 : 2077.0,968.6
+
+Message-log lines mentioning transform/4326: 0
+
+DIAGNOSIS: NO transform problems detected.

@@ -1,0 +1,8 @@
+dcn,date,item,from,to,reason,affected_deliverables
+DCN-001,2026-11-25,Conductor data source,Typical catalogue values (unattributed),Southwire SPEC 80100 + ACSR catalogue (sourced),Traceability,All electrical and mechanical results
+DCN-002,2026-11-25,UG cable model length,Fixed cable_km (0.9-1.3 km),Geometry-derived equivalent (entry + perimeter/8),Consistency with GIS layout,Power flow; UG schedule
+DCN-003,2026-11-25,DER connection,PV/BESS directly at 27.6 kV,Via 2500 kVA / 1500 kVA step-up transformers,Realism,S3-S5 results; E-010
+DCN-004,2026-11-25,Risers at J2/J4,Implied multiple risers per pole,Single riser + padmounted switchgear PMS-J2 / PMS-J4,Constructability,E-001; E-003; E-009; schedules
+DCN-005,2026-11-25,Development isolation,SP = end of F-12,SP bus + SW-SP switch (N.O. tie in ALT-C),Switching topology; ALT-C operability,E-001; E-002; E-012
+DCN-006,2026-11-25,Pole loading method,Transverse moment only (single ruling span),Vector loads per wire per section + guy screening,Completeness,Pole schedule; E-004; E-006; E-007; E-014
+DCN-007,2026-11-25,Clearance screening,Phase conductors only,Phase and neutral; per span; inclined catenary,Lowest conductor governs,Span schedule; E-008; E-013

@@ -1,0 +1,18 @@
+id,topic,description,priority,status
+OI-01,Canadian standards verification,"Replace NESC proxies and 6.0 m clearance placeholders with CSA C22.3 No. 1 (current edition) loading districts, clearances, load and strength factors.",High,Open
+OI-02,Manufacturer equipment data,"Obtain stress-strain/creep data (sag-tension), cable data sheets (R, X, C, ampacity for installation), transformer impedances, switchgear ratings.",High,Open (ACSR basic data verified)
+OI-03,Actual surveyed terrain,Survey/LiDAR profile along both pole lines; baseline assumes flat ground. Synthetic sensitivity shows a 3 m embankment cuts neutral clearance margin to about 0.8 m.,High,Open
+OI-04,Geotechnical conditions,Soil data for pole embedment and guy anchor capacity (12 guys/anchors screened).,High,Open
+OI-05,Detailed structural design,"Non-linear (P-delta) pole analysis, buckling under guy compression, crossarm/insulator/hardware checks, pole class selection to the governing standard.",High,Open
+OI-06,Protection coordination,"Fuse/recloser/breaker ratings and settings, coordination with F-12/F-14 breakers, DER anti-islanding and reverse-flow protection.",High,Open
+OI-07,Three-phase imbalance modelling,Single-phase laterals/padmounts modelled as balanced 3-phase equivalents; unbalanced (OpenDSS) study required.,Medium,Open
+OI-08,Utility interconnection approval,Connection Impact Assessment for PV/BESS; host LDC planning limits and breaker ratings; OEB Distribution System Code processes.,High,Open
+OI-09,Construction feasibility,"Road-allowance conflicts, existing utilities, tree clearing, municipal consent, traffic management, staging.",Medium,Open
+OI-10,Detailed cost estimates,Phase 3 conceptual estimate done from public US/Canadian benchmarks + illustrative allowances (WB1). Replace with host-utility unit costs and quotes at 30% design.,High,Partly addressed (Phase 3)
+OI-11,Planning-limit sensitivity,Phase 3 tornado varies the planning limit +/-5%: it moves the need year and the ALT-C vs staged-BESS margin; obtain the LDC criterion.,High,Sensitivity done - criterion still assumed
+OI-12,Secondary / service design,120/240 V secondary voltage drop and service sizing not performed.,Medium,Open
+OI-13,QGIS 3.44 desktop verification,"Phase 3: root cause found (ENGCRS has no geodetic datum -> QGIS cannot build the internal EPSG:4326 operation for CRS bounds / full extent, code 4096). Site grid re-expressed as local TM with notional origin; verified headless on QGIS 3.34.4 and 3.44.14 (zero transform messages, canvas zoomToFullExtent OK). Not executed on 3.44.15 by the developer.",Medium,Resolved in build - user to confirm on 3.44.15
+OI-14,AutoCAD verification,DXF files validated with ezdxf (parse + audit + Phase 3 composition check) and rendered to PDF; user opened 6 representative sheets in AutoCAD Electrical 2027 in Phase 2. Phase 3 composition changes not yet opened in AutoCAD.,Medium,Open - user acceptance
+OI-15,TS feeder position for F-14,Availability of a spare / expandable 27.6 kV feeder position and TS capacity is a dependency of ALT-C (and of every staged option); cost is an illustrative allowance.,High,Open
+OI-16,F-14 route,"Route length 8 km assumed; route survey, municipal consent and easements required. Route length is a top-3 driver of the ALT-C vs staged-BESS comparison.",High,Open
+OI-17,BESS ownership / regulatory treatment,Utility-owned BESS for deferral (staged options) requires confirmation of regulatory treatment and operating agreements.,Medium,Open

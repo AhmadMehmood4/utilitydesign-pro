@@ -1,0 +1,319 @@
+{
+  "_note": "HYPOTHETICAL design basis for an educational preliminary design. The site, feeder F-12, loads and all electrical assets are fictitious. Coordinates are in a local engineering site grid (metres) that does not correspond to any real-world location. Every value is traceable to docs/references_and_assumptions.md.",
+  "project": {
+    "name": "Cedar Ridge Community - 27.6 kV Distribution Extension",
+    "client": "Cedar Ridge Developments Inc. (fictitious), on behalf of a host LDC (fictitious)",
+    "project_no": "UDP-2026-001"
+  },
+  "system": {
+    "v_nominal_kV": 27.6,
+    "f_Hz": 60,
+    "source_v_pu": 1.02,
+    "source_isc_3ph_kA": 14.0,
+    "source_x_over_r": 15.0,
+    "mv_v_min_pu": 0.95,
+    "mv_v_max_pu": 1.05,
+    "feeder_planning_limit_pct_ampacity": 50.0,
+    "phase_spacing_m": [
+      0.76,
+      0.76,
+      1.52
+    ]
+  },
+  "existing_feeder": {
+    "id": "F-12 (hypothetical)",
+    "conductor": "HAWK",
+    "length_km": 8.0,
+    "n_sections": 8,
+    "existing_peak_MW": 10.0,
+    "existing_pf": 0.95,
+    "annual_growth": 0.015,
+    "planning_horizon_yr": 10
+  },
+  "overhead_trunk": {
+    "id": "OH-T1 Concession Rd",
+    "conductor": "LINNET",
+    "pole_line": [
+      [
+        0,
+        11
+      ],
+      [
+        600,
+        11
+      ],
+      [
+        980,
+        60
+      ],
+      [
+        1300,
+        60
+      ],
+      [
+        1600,
+        60
+      ]
+    ],
+    "nodes": {
+      "SP": 0,
+      "J1": 1,
+      "J2": 2,
+      "J3": 3,
+      "J4": 4
+    }
+  },
+  "overhead_branch": {
+    "id": "OH-B1 Ridge Ave",
+    "conductor": "PIGEON",
+    "from": "J2",
+    "pole_line": [
+      [
+        980,
+        60
+      ],
+      [
+        1000,
+        360
+      ],
+      [
+        1085,
+        640
+      ]
+    ],
+    "end_node": "J5"
+  },
+  "road_centrelines": {
+    "Concession Rd 7 (hypothetical)": [
+      [
+        -100,
+        0
+      ],
+      [
+        600,
+        0
+      ],
+      [
+        980,
+        49
+      ],
+      [
+        1850,
+        49
+      ]
+    ],
+    "Ridge Ave (hypothetical)": [
+      [
+        970,
+        48
+      ],
+      [
+        990,
+        360
+      ],
+      [
+        1075,
+        660
+      ]
+    ]
+  },
+  "ug_cable": {
+    "id": "1/0 AWG Al 28 kV TRXLPE (typical)",
+    "r_ohm_per_km": 0.64,
+    "x_ohm_per_km": 0.16,
+    "c_nf_per_km": 180,
+    "ampacity_A": 190
+  },
+  "subdivisions": {
+    "N1": {
+      "riser_at": "J1",
+      "polygon": [
+        [
+          300,
+          60
+        ],
+        [
+          850,
+          60
+        ],
+        [
+          850,
+          450
+        ],
+        [
+          300,
+          450
+        ]
+      ],
+      "homes": 80,
+      "cable_km": 0.9,
+      "phase": 1
+    },
+    "N2": {
+      "riser_at": "J5",
+      "polygon": [
+        [
+          1110,
+          140
+        ],
+        [
+          1500,
+          140
+        ],
+        [
+          1500,
+          620
+        ],
+        [
+          1110,
+          620
+        ]
+      ],
+      "homes": 120,
+      "cable_km": 1.2,
+      "phase": 1
+    },
+    "N3": {
+      "riser_at": "J3",
+      "polygon": [
+        [
+          1150,
+          -60
+        ],
+        [
+          1550,
+          -60
+        ],
+        [
+          1550,
+          -450
+        ],
+        [
+          1150,
+          -450
+        ]
+      ],
+      "homes": 80,
+      "cable_km": 0.9,
+      "phase": 1
+    },
+    "N4": {
+      "riser_at": "J4",
+      "polygon": [
+        [
+          1650,
+          110
+        ],
+        [
+          2000,
+          110
+        ],
+        [
+          2000,
+          500
+        ],
+        [
+          1650,
+          500
+        ]
+      ],
+      "homes": 150,
+      "cable_km": 1.3,
+      "phase": 2
+    }
+  },
+  "commercial": {
+    "PLAZA": {
+      "at": "J2",
+      "xy": [
+        1030,
+        100
+      ],
+      "peak_kW": 600,
+      "pf": 0.92,
+      "xfmr_kVA": 1000,
+      "lv_kV": 0.6
+    },
+    "SCHOOL": {
+      "at": "J2",
+      "xy": [
+        900,
+        -150
+      ],
+      "peak_kW": 250,
+      "pf": 0.92,
+      "xfmr_kVA": 500,
+      "lv_kV": 0.6
+    },
+    "EV_HUB": {
+      "at": "J4",
+      "xy": [
+        1560,
+        100
+      ],
+      "chargers_phase1": 4,
+      "chargers_buildout": 8,
+      "kW_each": 150,
+      "coincidence": 0.85,
+      "pf": 0.98,
+      "xfmr_kVA_phase1": 750,
+      "lv_kV": 0.6
+    }
+  },
+  "der": {
+    "PV": {
+      "at": "J4",
+      "polygon": [
+        [
+          1620,
+          -110
+        ],
+        [
+          1900,
+          -110
+        ],
+        [
+          1900,
+          -420
+        ],
+        [
+          1620,
+          -420
+        ]
+      ],
+      "ac_MW": 2.0
+    },
+    "BESS": {
+      "at": "J4",
+      "xy": [
+        1610,
+        -80
+      ],
+      "p_MW": 1.0,
+      "e_MWh": 4.0,
+      "soc_min": 0.1,
+      "soc_max": 0.95,
+      "eta_rt": 0.88
+    }
+  },
+  "residential": {
+    "pf": 0.95,
+    "padmount_kVA": 50,
+    "ev_penetration_phase1": 0.2,
+    "ev_penetration_buildout": 0.6
+  },
+  "overhead": {
+    "max_span_m": 45.0,
+    "pole_length_m": 13.72,
+    "primary_attach_below_top_m": 0.3,
+    "neutral_below_primary_m": 1.2,
+    "min_ground_clearance_m": 6.0,
+    "ground_clearance_note": "ASSUMED screening value (ASM-M07); replace with the CSA C22.3 No. 1 clearance for 27.6 kV over roads (paywalled standard)."
+  },
+  "_frozen_note": "FROZEN Phase 1 design basis (revision A). Used only by tests/test_legacy_phase1.py to prove the Phase 2 code reproduces Phase 1 results when given Phase 1 inputs.",
+  "conductor_library": "data/references/conductors_phase1_typical.json",
+  "meta": {
+    "schema": "UDP-DB-1.0",
+    "revision": "A"
+  }
+}

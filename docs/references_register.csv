@@ -1,0 +1,13 @@
+id,reference,access,edition_or_date,used_for,status
+REF-01,"IESO - Markham/Richmond Hill regional planning letter of support (York Region, 230 kV TS to 27.6 kV)",Public PDF,2017,Voltage level context,Accessed
+REF-02,"CSA C235:19 Preferred voltage levels for AC systems, 0 to 50 000 V",Paywalled,2019,Voltage criteria,NOT accessed - planning band assumed
+REF-03,Hydro-Quebec 'Influencing factors of power quality' (reproduces CAN3-C235-83 ranges),Public web,-,Customer voltage range context,Accessed (Phase 1)
+REF-04,"CSA C22.3 No. 1 Overhead systems (editions 2015, 2020, 2025)",Paywalled,2015/2020/2025,"Loading, clearances, strength",NOT accessed - proxies/placeholders used
+REF-05,"Ontario Regulation 22/04 Electrical Distribution Safety, s.5 (references CSA C22.3 No. 1-15 and No. 7-15)",ontario.ca e-Laws,Consolidated to O. Reg. 220/17,Regulatory context,Accessed 2026-11-25
+REF-06,ESA Distributor Flash Notice DFN-01-26 (CSA C22.3 No. 1:25 and No. 7:25 published),esasafe.com,2026-02-20,Standards currency,Accessed (search summary)
+REF-07,Southwire SPEC 80100 ACSR,cabletechsupport.southwire.com,rev 1.000.024,Conductor data,Accessed 2026-11-25
+REF-08,"Southwire ACSR catalogue sheet (AC resistance 75 C, ampacity)",assets.southwire.com PDF,printed 2012-04-19,Conductor data,Accessed 2026-11-25
+REF-09,"ANSI C2 National Electrical Safety Code - Rule 250B, Table 253-1, Rule 261 (used as PROXY values)",Paywalled; values widely published,-,Proxy loading/factors,Values not verified against the code text
+REF-10,ANSI O5.1 Wood poles - designated fibre stress,Paywalled,-,Pole strength,Value not verified against the standard text
+REF-11,"pandapower documentation (power flow, IEC 60909 short circuit)",pandapower.org,v3.5.6,Methods,Software used
+REF-12,York Region utility relocation design guideline,york.ca,-,Context (concept B),Accessed (Phase 1)

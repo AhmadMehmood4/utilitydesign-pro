@@ -1,0 +1,87 @@
+[
+ {
+  "from": "TS",
+  "to": "F12-8",
+  "element": "F-12"
+ },
+ {
+  "from": "F12-8",
+  "to": "SP",
+  "element": "SW-SP"
+ },
+ {
+  "from": "SP",
+  "to": "J1",
+  "element": "OH trunk SP-J1"
+ },
+ {
+  "from": "J1",
+  "to": "J2",
+  "element": "OH trunk J1-J2"
+ },
+ {
+  "from": "J2",
+  "to": "J3",
+  "element": "OH trunk J2-J3"
+ },
+ {
+  "from": "J3",
+  "to": "J4",
+  "element": "OH trunk J3-J4"
+ },
+ {
+  "from": "J2",
+  "to": "J5",
+  "element": "OH branch J2-J5"
+ },
+ {
+  "from": "J1",
+  "to": "N1",
+  "element": "UG N1"
+ },
+ {
+  "from": "J3",
+  "to": "N3",
+  "element": "UG N3"
+ },
+ {
+  "from": "J5",
+  "to": "N2",
+  "element": "UG N2"
+ },
+ {
+  "from": "J2",
+  "to": "PLAZA",
+  "element": "TX PLAZA"
+ },
+ {
+  "from": "J2",
+  "to": "SCHOOL",
+  "element": "TX SCHOOL"
+ },
+ {
+  "from": "J4",
+  "to": "N4",
+  "element": "UG N4"
+ },
+ {
+  "from": "J4",
+  "to": "EV_HUB",
+  "element": "TX EV_HUB"
+ },
+ {
+  "from": "J4",
+  "to": "PV",
+  "element": "TX PV"
+ },
+ {
+  "from": "J4",
+  "to": "BESS",
+  "element": "TX BESS"
+ },
+ {
+  "from": "TS",
+  "to": "SP",
+  "element": "NEW feeder F-14 TS-SP (ALT-C)"
+ }
+]

@@ -1,0 +1,16 @@
+equip_id,type,location,x,y,conceptual_rating,quantity,feeder,drawing,status,in_network_model
+CB-F12,"Feeder circuit breaker (existing, at TS)",TS,,,27.6 kV class; rating not known,1,F-12,UDP-E-001,EXISTING,yes (switch)
+SW-SP,3-ph gang-operated load-break switch (development isolation / ALT-C tie),SP,0.0,11.0,"27.6 kV class, rating TBD",1,F-12,UDP-E-001,PROPOSED,yes (bus-bus switch)
+FCO-J1,Riser pole: 3-ph fused cutouts + surge arresters + cable terminations,J1,600.0,11.0,27 kV class; fuse size NOT selected,1,F-12,UDP-E-009,PROPOSED,no
+FCO-J2,Riser pole: 3-ph fused cutouts + surge arresters + cable terminations,J2,980.0,60.0,27 kV class; fuse size NOT selected,1,F-12,UDP-E-009,PROPOSED,no
+FCO-J3,Riser pole: 3-ph fused cutouts + surge arresters + cable terminations,J3,1300.0,60.0,27 kV class; fuse size NOT selected,1,F-12,UDP-E-009,PROPOSED,no
+FCO-J4,Riser pole: 3-ph fused cutouts + surge arresters + cable terminations,J4,1600.0,60.0,27 kV class; fuse size NOT selected,1,F-12,UDP-E-009,PROPOSED,no
+FCO-J5,Riser pole: 3-ph fused cutouts + surge arresters + cable terminations,J5,1085.0,640.0,27 kV class; fuse size NOT selected,1,F-12,UDP-E-009,PROPOSED,no
+PMS-J2,"28 kV padmounted switchgear, 2 load-break + 2 fused ways (conceptual)",J2,995.0,80.0,"28 kV class, 4 ways; fuse sizes NOT selected",1,F-12,UDP-E-009,PROPOSED,no
+PMS-J4,"28 kV padmounted switchgear, 2 load-break + 4 fused ways (conceptual)",J4,1625.0,82.0,"28 kV class, 6 ways; fuse sizes NOT selected",1,F-12,UDP-E-009,PROPOSED,no
+NOP-N1,Normally-open point in UG loop (padmount switching),N1,549.61,420.0,28 kV class,1,F-12,UDP-E-009,PROPOSED,no
+NOP-N2,Normally-open point in UG loop (padmount switching),N2,1469.11,170.99,28 kV class,1,F-12,UDP-E-009,PROPOSED,no
+NOP-N3,Normally-open point in UG loop (padmount switching),N3,1399.56,-420.0,28 kV class,1,F-12,UDP-E-009,PROPOSED,no
+NOP-N4,Normally-open point in UG loop (padmount switching),N4,1969.13,469.31,28 kV class,1,F-12,UDP-E-009,PROPOSED,no
+REC-DER,"Pad-mounted DER interconnection recloser (PV + BESS), fed from PMS-J4",J4,1640.0,-70.0,27.6 kV class; settings NOT determined,1,F-12,UDP-E-010,PROPOSED,no
+CB-F14,New feeder circuit breaker at TS (ALT-C),TS,,,"27.6 kV class, rating TBD",1,F-14,UDP-E-012,ALTERNATIVE,yes (ALT-C)
